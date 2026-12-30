@@ -1,0 +1,223 @@
+[
+  {
+    "rank": 0,
+    "totalXp": 0,
+    "name": "Unranked"
+  },
+  {
+    "rank": 1,
+    "totalXp": 2500,
+    "name": "Initiate",
+    "nameZh": "启蒙者"
+  },
+  {
+    "rank": 2,
+    "totalXp": 10000,
+    "name": "Silver Initiate",
+    "nameZh": "白银启蒙者"
+  },
+  {
+    "rank": 3,
+    "totalXp": 22500,
+    "name": "Gold Initiate",
+    "nameZh": "黄金启蒙者"
+  },
+  {
+    "rank": 4,
+    "totalXp": 40000,
+    "name": "Novice",
+    "nameZh": "信徒"
+  },
+  {
+    "rank": 5,
+    "totalXp": 62500,
+    "name": "Silver Novice",
+    "nameZh": "白银信徒"
+  },
+  {
+    "rank": 6,
+    "totalXp": 90000,
+    "name": "Gold Novice",
+    "nameZh": "黄金信徒"
+  },
+  {
+    "rank": 7,
+    "totalXp": 122500,
+    "name": "Disciple",
+    "nameZh": "门徒"
+  },
+  {
+    "rank": 8,
+    "totalXp": 160000,
+    "name": "Silver Disciple",
+    "nameZh": "白银门徒"
+  },
+  {
+    "rank": 9,
+    "totalXp": 202500,
+    "name": "Gold Disciple",
+    "nameZh": "黄金门徒"
+  },
+  {
+    "rank": 10,
+    "totalXp": 250000,
+    "name": "Seeker",
+    "nameZh": "探求者"
+  },
+  {
+    "rank": 11,
+    "totalXp": 302500,
+    "name": "Silver Seeker",
+    "nameZh": "白银探求者"
+  },
+  {
+    "rank": 12,
+    "totalXp": 360000,
+    "name": "Gold Seeker",
+    "nameZh": "黄金探求者"
+  },
+  {
+    "rank": 13,
+    "totalXp": 422500,
+    "name": "Hunter",
+    "nameZh": "巡猎者"
+  },
+  {
+    "rank": 14,
+    "totalXp": 490000,
+    "name": "Silver Hunter",
+    "nameZh": "白银巡猎者"
+  },
+  {
+    "rank": 15,
+    "totalXp": 562500,
+    "name": "Gold Hunter",
+    "nameZh": "黄金巡猎者"
+  },
+  {
+    "rank": 16,
+    "totalXp": 640000,
+    "name": "Eagle",
+    "nameZh": "苍鹰"
+  },
+  {
+    "rank": 17,
+    "totalXp": 722500,
+    "name": "Silver Eagle",
+    "nameZh": "白银苍鹰"
+  },
+  {
+    "rank": 18,
+    "totalXp": 810000,
+    "name": "Gold Eagle",
+    "nameZh": "黄金苍鹰"
+  },
+  {
+    "rank": 19,
+    "totalXp": 902500,
+    "name": "Tiger",
+    "nameZh": "猎虎"
+  },
+  {
+    "rank": 20,
+    "totalXp": 1000000,
+    "name": "Silver Tiger",
+    "nameZh": "白银猎虎"
+  },
+  {
+    "rank": 21,
+    "totalXp": 1102500,
+    "name": "Gold Tiger",
+    "nameZh": "黄金猎虎"
+  },
+  {
+    "rank": 22,
+    "totalXp": 1210000,
+    "name": "Dragon",
+    "nameZh": "天龙"
+  },
+  {
+    "rank": 23,
+    "totalXp": 1322500,
+    "name": "Silver Dragon",
+    "nameZh": "白银天龙"
+  },
+  {
+    "rank": 24,
+    "totalXp": 1440000,
+    "name": "Gold Dragon",
+    "nameZh": "黄金天龙"
+  },
+  {
+    "rank": 25,
+    "totalXp": 1562500,
+    "name": "Sage",
+    "nameZh": "圣者"
+  },
+  {
+    "rank": 26,
+    "totalXp": 1690000,
+    "name": "Silver Sage",
+    "nameZh": "白银圣者"
+  },
+  {
+    "rank": 27,
+    "totalXp": 1822500,
+    "name": "Gold Sage",
+    "nameZh": "黄金圣者"
+  },
+  {
+    "rank": 28,
+    "totalXp": 1960000,
+    "name": "Master",
+    "nameZh": "大师"
+  },
+  {
+    "rank": 29,
+    "totalXp": 2102500,
+    "name": "Middle Master",
+    "nameZh": "宗师"
+  },
+  {
+    "rank": 30,
+    "totalXp": 2250000,
+    "name": "True Master",
+    "nameZh": "至崇宗师"
+  },
+  {
+    "rank": 31,
+    "totalXp": 2397500,
+    "name": "Legendary 1",
+    "legendary": 1
+  },
+  {
+    "rank": 32,
+    "totalXp": 2545000,
+    "name": "Legendary 2",
+    "legendary": 2
+  },
+  {
+    "rank": 33,
+    "totalXp": 2692500,
+    "name": "Legendary 3",
+    "legendary": 3
+  },
+  {
+    "rank": 34,
+    "totalXp": 2840000,
+    "name": "Legendary 4",
+    "legendary": 4
+  },
+  {
+    "rank": 35,
+    "totalXp": 2987500,
+    "name": "Legendary 5",
+    "legendary": 5
+  },
+  {
+    "rank": 36,
+    "totalXp": 3135000,
+    "name": "Legendary 6",
+    "legendary": 6
+  }
+]

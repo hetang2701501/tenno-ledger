@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Lith A1", "era": "Lith", "code": "A1", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeStock", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeBarrel", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeReceiver", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeNeuroptics", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeSystems", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "Everest (Earth)", "missionType": "Excavation", "rotation": "B", "chance": 0.22 },
+      { "location": "Tethys (Saturn)", "missionType": "Sabotage", "rotation": null, "chance": 0.18 },
+      { "location": "Cytherea (Venus)", "missionType": "Interception", "rotation": "A", "chance": 0.11 },
+      { "location": "Kuva Fortress (Kuva Fortress)", "missionType": "Survival", "rotation": "A", "chance": 0.06 }
+    ]
+  },
+  {
+    "name": "Meso B3", "era": "Meso", "code": "B3", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeBlade", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeGauntlet", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeReceiver", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeChassis", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeStock", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "Io (Jupiter)", "missionType": "Defense", "rotation": "B", "chance": 0.26 },
+      { "location": "Mercury (Mercury)", "missionType": "Interception", "rotation": "A", "chance": 0.14 },
+      { "location": "Lares (Mercury)", "missionType": "Rescue", "rotation": null, "chance": 0.09 }
+    ]
+  },
+  {
+    "name": "Neo A8", "era": "Neo", "code": "A8", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeBarrel", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeReceiver", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeChassis", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeNeuroptics", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeNeuroptics", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "Ceres (Ceres)", "missionType": "Sabotage", "rotation": null, "chance": 0.25 },
+      { "location": "Kappa (Sedna)", "missionType": "Spy", "rotation": null, "chance": 0.17 },
+      { "location": "Hydra (Pluto)", "missionType": "Defense", "rotation": "C", "chance": 0.12 },
+      { "location": "Zagman (Europa)", "missionType": "Capture", "rotation": null, "chance": 0.05 }
+    ]
+  },
+  {
+    "name": "Neo S1", "era": "Neo", "code": "S1", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeBarrel", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeSystems", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeChassis", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeBlueprint", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeBlueprint", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "Ceres (Ceres)", "missionType": "Survival", "rotation": "A", "chance": 0.19 },
+      { "location": "Triton (Neptune)", "missionType": "Survival", "rotation": "B", "chance": 0.15 },
+      { "location": "Nereid (Neptune)", "missionType": "Interception", "rotation": "A", "chance": 0.08 }
+    ]
+  },
+  {
+    "name": "Axi K5", "era": "Axi", "code": "K5", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeSystems", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeBlade", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeReceiver", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeNeuroptics", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeStock", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "Xini (Eris)", "missionType": "Interception", "rotation": "B", "chance": 0.24 },
+      { "location": "Hieracon (Pluto)", "missionType": "Excavation", "rotation": "B", "chance": 0.21 },
+      { "location": "Mot (Void)", "missionType": "Survival", "rotation": "C", "chance": 0.13 },
+      { "location": "Tycho (Lua)", "missionType": "Survival", "rotation": "A", "chance": 0.07 }
+    ]
+  },
+  {
+    "name": "Axi V9", "era": "Axi", "code": "V9", "vaulted": true,
+    "rewards": [
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeChassis", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeChassis", "rarity": "Common", "chance": 0.2533 },
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeNeuroptics", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeSystems", "rarity": "Uncommon", "chance": 0.11 },
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeBlueprint", "rarity": "Rare", "chance": 0.0201 }
+    ],
+    "drops": [
+      { "location": "（已入库 · 无活跃来源）", "missionType": "—", "rotation": null, "chance": 0 }
+    ]
+  },
+  {
+    "name": "Requiem S1", "era": "Requiem", "code": "S1", "vaulted": false,
+    "rewards": [
+      { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemSatal", "rarity": "Uncommon", "chance": 0.34 },
+      { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemLohk", "rarity": "Uncommon", "chance": 0.33 },
+      { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemXata", "rarity": "Uncommon", "chance": 0.33 }
+    ],
+    "drops": [
+      { "location": "Kuva Flood（玄骸洪流）", "missionType": "Kuva Flood", "rotation": null, "chance": 1 }
+    ]
+  }
+]

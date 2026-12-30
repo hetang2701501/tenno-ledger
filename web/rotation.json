@@ -1,0 +1,89 @@
+{
+  "asOf": "2026-12-26T05:53:13.692Z",
+  "offers": [
+    {
+      "uniqueName": "/Lotus/Powersuits/Wraith/SevagothPrime",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 3
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 2
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelPowersuits/NautilusPrimeSentinelPowerSuit",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 2
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Pirate/HydroidPrime",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 3
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeNamiSkyla/PrimeNamiSkyla",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 2
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": null,
+      "regal": 2
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T1VoidProjectionSevagothHydroidVaultABronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T2VoidProjectionSevagothHydroidVaultABronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultABronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T3VoidProjectionSevagothHydroidVaultBBronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultABronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    },
+    {
+      "uniqueName": "/Lotus/Types/Game/Projections/T4VoidProjectionSevagothHydroidVaultBBronze",
+      "from": 1795719600000,
+      "until": 1799349600000,
+      "aya": 1,
+      "regal": null
+    }
+  ]
+}

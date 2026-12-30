@@ -1,0 +1,87 @@
+{
+  "_synthetic": true,
+  "_note": "合成数据（QA 手工构造，非真实账号）。字段形状按 lead 任务描述与 DE getProfileViewingData 的常见结构合成：顶层 Stats.Weapons[] 含 type/equipTime/xp/kills；Results[0].LoadOutInventory.XPInfo[] 含 ItemType/XP。uniqueName 除守护武器路径段外均为示意，未与真实导出核对；accountId 为全 0 占位符，昵称/邮箱/白金均为假值，仅用于脱敏回归。",
+  "accountId": "000000000000000000000000",
+  "Stats": {
+    "Weapons": [
+      {
+        "type": "/Lotus/Types/Sentinels/SentinelWeapons/SyntheticSentinelGun",
+        "equipTime": 999999,
+        "xp": 450000,
+        "kills": 1200
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticArchGun",
+        "equipTime": 800000,
+        "xp": 225000,
+        "kills": 300
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticPrimaryCap40",
+        "equipTime": 500000,
+        "xp": 450000,
+        "kills": 4200
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticSecondary",
+        "equipTime": 400000,
+        "xp": 449999,
+        "kills": 900
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticMelee",
+        "equipTime": 300000,
+        "xp": 900001,
+        "kills": 77
+      },
+      {
+        "type": "/Lotus/Types/Suits/SyntheticFrameA",
+        "equipTime": 200000,
+        "xp": 900000,
+        "kills": 0
+      },
+      {
+        "type": "/Lotus/Types/Suits/SyntheticFrameB",
+        "equipTime": 100000,
+        "xp": 450000,
+        "kills": 0
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticPrimaryForma",
+        "equipTime": 500000,
+        "xp": 500000,
+        "kills": 10
+      },
+      {
+        "type": "/Lotus/Types/Weapons/SyntheticMeleeB",
+        "xp": 1000,
+        "kills": 3
+      }
+    ]
+  },
+  "Results": [
+    {
+      "DisplayName": "SyntheticTenno",
+      "PlayerLevel": 7,
+      "AccountId": "000000000000000000000000",
+      "Email": "synthetic@example.invalid",
+      "PlatinumBalance": 1234,
+      "LoadOutInventory": {
+        "XPInfo": [
+          { "ItemType": "/Lotus/Types/Suits/SyntheticFrameA", "XP": 900000 },
+          { "ItemType": "/Lotus/Types/Suits/SyntheticFrameB", "XP": 450000 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticPrimaryCap40", "XP": 450000 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticSecondary", "XP": 449999 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticMelee", "XP": 900001 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticPrimaryForma", "XP": 500000 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticArchGun", "XP": 225000 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticMeleeB", "XP": 1000 },
+          { "ItemType": "/Lotus/Types/Sentinels/SyntheticSentinel", "XP": 900000 },
+          { "ItemType": "/Lotus/Types/Sentinels/SentinelWeapons/SyntheticSentinelGun", "XP": 450000 },
+          { "ItemType": "/Lotus/Types/Misc/SyntheticNonMasterable", "XP": 0 },
+          { "ItemType": "/Lotus/Types/Weapons/SyntheticNotInIndex", "XP": 12345 }
+        ]
+      }
+    }
+  ]
+}

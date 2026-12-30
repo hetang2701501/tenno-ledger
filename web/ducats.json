@@ -1,0 +1,4237 @@
+[
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ZephyrPrimeChassisBlueprint",
+  "name": "Zephyr Prime 机体 蓝图",
+  "en": "Zephyr Prime Chassis Blueprint",
+  "slug": "zephyr_prime_chassis_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeBlade",
+  "name": "救赎者 Prime 刀刃",
+  "en": "Redeemer Prime Blade",
+  "slug": "redeemer_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkjagaraPrimeReceiver",
+  "name": "觉醒双枪 Prime 枪机",
+  "en": "Akjagara Prime Receiver",
+  "slug": "akjagara_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZhugePrimeStock",
+  "name": "诸葛连弩 Prime 弓身",
+  "en": "Zhuge Prime Grip",
+  "slug": "zhuge_prime_grip",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/PrimeWyrmSentinelBlueprint",
+  "name": "蛟龙 Prime 蓝图",
+  "en": "Wyrm Prime Blueprint",
+  "slug": "wyrm_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimePolearmBlade",
+  "name": "欧特鲁斯 Prime 刀刃",
+  "en": "Orthos Prime Blade",
+  "slug": "orthos_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LokiPrimeSystemsBlueprint",
+  "name": "Loki Prime 系统 蓝图",
+  "en": "Loki Prime Systems Blueprint",
+  "slug": "loki_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/ArchwingRecipes/PrimeArchwing/PrimeArchwingChassisBlueprint",
+  "name": "陨蜓 Prime 外甲 蓝图",
+  "en": "Odonata Prime Harness Blueprint",
+  "slug": "odonata_prime_harness_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/ArchwingRecipes/PrimeArchwing/PrimeArchwingSystemsBlueprint",
+  "name": "陨蜓 Prime 系统 蓝图",
+  "en": "Odonata Prime Systems Blueprint",
+  "slug": "odonata_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeHikouHolster",
+  "name": "飞扬 Prime 镖袋",
+  "en": "Hikou Prime Pouch",
+  "slug": "hikou_prime_pouch",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeScytheBlueprint",
+  "name": "收割者 Prime 蓝图",
+  "en": "Reaper Prime Blueprint",
+  "slug": "reaper_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RhinoPrimeHelmetBlueprint",
+  "name": "Rhino Prime 头部神经光元 蓝图",
+  "en": "Rhino Prime Neuroptics Blueprint",
+  "slug": "rhino_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBallisticaString",
+  "name": "布里斯提卡 Prime 弓弦",
+  "en": "Ballistica Prime String",
+  "slug": "ballistica_prime_string",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OberonPrimeHelmetBlueprint",
+  "name": "Oberon Prime 头部神经光元 蓝图",
+  "en": "Oberon Prime Neuroptics Blueprint",
+  "slug": "oberon_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VoltPrimeHelmetBlueprint",
+  "name": "Volt Prime 头部神经光元 蓝图",
+  "en": "Volt Prime Neuroptics Blueprint",
+  "slug": "volt_prime_neuroptics_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBallisticaLowerLimb",
+  "name": "布里斯提卡 Prime 下弓臂",
+  "en": "Ballistica Prime Lower Limb",
+  "slug": "ballistica_prime_lower_limb",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VoltPrimeChassisBlueprint",
+  "name": "Volt Prime 机体 蓝图",
+  "en": "Volt Prime Chassis Blueprint",
+  "slug": "volt_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/ZhugePrimeBlueprint",
+  "name": "诸葛连弩 Prime 蓝图",
+  "en": "Zhuge Prime Blueprint",
+  "slug": "zhuge_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NinkondiPrimeChain",
+  "name": "降灵追猎者 Prime 链条",
+  "en": "Ninkondi Prime Chain",
+  "slug": "ninkondi_prime_chain",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZhugePrimeReceiver",
+  "name": "诸葛连弩 Prime 枪机",
+  "en": "Zhuge Prime Receiver",
+  "slug": "zhuge_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WukongPrimeHelmetBlueprint",
+  "name": "Wukong Prime 头部神经光元 蓝图",
+  "en": "Wukong Prime Neuroptics Blueprint",
+  "slug": "wukong_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EmberPrimeHelmetBlueprint",
+  "name": "Ember Prime 头部神经光元 蓝图",
+  "en": "Ember Prime Neuroptics Blueprint",
+  "slug": "ember_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NyxPrimeBlueprint",
+  "name": "Nyx Prime 蓝图",
+  "en": "Nyx Prime Blueprint",
+  "slug": "nyx_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NyxPrimeSystemsBlueprint",
+  "name": "Nyx Prime 系统 蓝图",
+  "en": "Nyx Prime Systems Blueprint",
+  "slug": "nyx_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NyxPrimeHelmetBlueprint",
+  "name": "Nyx Prime 头部神经光元 蓝图",
+  "en": "Nyx Prime Neuroptics Blueprint",
+  "slug": "nyx_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RhinoPrimeBlueprint",
+  "name": "Rhino Prime 蓝图",
+  "en": "Rhino Prime Blueprint",
+  "slug": "rhino_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeTigrisReceiver",
+  "name": "猛虎 Prime 枪机",
+  "en": "Tigris Prime Receiver",
+  "slug": "tigris_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeHeliosCarapace",
+  "name": "赫利俄斯 Prime 外壳",
+  "en": "Helios Prime Carapace",
+  "slug": "helios_prime_carapace",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeWyrmSystems",
+  "name": "蛟龙 Prime 系统",
+  "en": "Wyrm Prime Systems",
+  "slug": "wyrm_prime_systems",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TrinityPrimeHelmetBlueprint",
+  "name": "Trinity Prime 头部神经光元 蓝图",
+  "en": "Trinity Prime Neuroptics Blueprint",
+  "slug": "trinity_prime_neuroptics_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeFangHandle",
+  "name": "狼牙 Prime 握柄",
+  "en": "Fang Prime Handle",
+  "slug": "fang_prime_handle",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NyxPrimeChassisBlueprint",
+  "name": "Nyx Prime 机体 蓝图",
+  "en": "Nyx Prime Chassis Blueprint",
+  "slug": "nyx_prime_chassis_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LokiPrimeChassisBlueprint",
+  "name": "Loki Prime 机体 蓝图",
+  "en": "Loki Prime Chassis Blueprint",
+  "slug": "loki_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MagPrimeChassisBlueprint",
+  "name": "Mag Prime 机体 蓝图",
+  "en": "Mag Prime Chassis Blueprint",
+  "slug": "mag_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeNamiSkylaHandle",
+  "name": "海波斯库拉对剑 Prime 握柄",
+  "en": "Nami Skyla Prime Handle",
+  "slug": "nami_skyla_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PyranaPrimeBlueprint",
+  "name": "食人鱼 Prime 蓝图",
+  "en": "Pyrana Prime Blueprint",
+  "slug": "pyrana_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PyranaPrimeReceiver",
+  "name": "食人鱼 Prime 枪机",
+  "en": "Pyrana Prime Receiver",
+  "slug": "pyrana_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PyranaPrimeBarrel",
+  "name": "食人鱼 Prime 枪管",
+  "en": "Pyrana Prime Barrel",
+  "slug": "pyrana_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LokiPrimeHelmetBlueprint",
+  "name": "Loki Prime 头部神经光元 蓝图",
+  "en": "Loki Prime Neuroptics Blueprint",
+  "slug": "loki_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AnkyrosPrimeBlade",
+  "name": "甲龙双拳 Prime 刀刃",
+  "en": "Ankyros Prime Blade",
+  "slug": "ankyros_prime_blade",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AnkyrosPrimeGauntlet",
+  "name": "甲龙双拳 Prime 拳套",
+  "en": "Ankyros Prime Gauntlet",
+  "slug": "ankyros_prime_gauntlet",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeBoBlueprint",
+  "name": "玻之武杖 Prime 蓝图",
+  "en": "Bo Prime Blueprint",
+  "slug": "bo_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SilvaAegisPrimeGuard",
+  "name": "席瓦 & 神盾 Prime 护手",
+  "en": "Silva & Aegis Prime Guard",
+  "slug": "silva_and_aegis_prime_guard",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeTigrisStock",
+  "name": "猛虎 Prime 枪托",
+  "en": "Tigris Prime Stock",
+  "slug": "tigris_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AshPrimeHelmetBlueprint",
+  "name": "Ash Prime 头部神经光元 蓝图",
+  "en": "Ash Prime Neuroptics Blueprint",
+  "slug": "ash_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VectisPrimeStock",
+  "name": "守望者 Prime 枪托",
+  "en": "Vectis Prime Stock",
+  "slug": "vectis_prime_stock",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoHandle",
+  "name": "玻之武杖 Prime 握柄",
+  "en": "Bo Prime Handle",
+  "slug": "bo_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/PrimeCarrierSentinelBlueprint",
+  "name": "搬运者 Prime 蓝图",
+  "en": "Carrier Prime Blueprint",
+  "slug": "carrier_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VectisPrimeBarrel",
+  "name": "守望者 Prime 枪管",
+  "en": "Vectis Prime Barrel",
+  "slug": "vectis_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SomaPrimeBlueprint",
+  "name": "月神 Prime 蓝图",
+  "en": "Soma Prime Blueprint",
+  "slug": "soma_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeBarrel",
+  "name": "瓦斯托 Prime 枪管",
+  "en": "Vasto Prime Barrel",
+  "slug": "vasto_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VastoPrimeBlueprint",
+  "name": "瓦斯托 Prime 蓝图",
+  "en": "Vasto Prime Blueprint",
+  "slug": "vasto_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TipedoPrimeHandle",
+  "name": "提佩多 Prime 握柄",
+  "en": "Tipedo Prime Handle",
+  "slug": "tipedo_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EquinoxPrimeBlueprint",
+  "name": "Equinox Prime 蓝图",
+  "en": "Equinox Prime Blueprint",
+  "slug": "equinox_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BroncoPrimeBarrel",
+  "name": "野马 Prime 枪管",
+  "en": "Bronco Prime Barrel",
+  "slug": "bronco_prime_barrel",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NovaPrimeSystemsBlueprint",
+  "name": "Nova Prime 系统 蓝图",
+  "en": "Nova Prime Systems Blueprint",
+  "slug": "nova_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/FrostPrimeBlueprint",
+  "name": "Frost Prime 蓝图",
+  "en": "Frost Prime Blueprint",
+  "slug": "frost_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BroncoPrimeBlueprint",
+  "name": "野马 Prime 蓝图",
+  "en": "Bronco Prime Blueprint",
+  "slug": "bronco_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BurstonPrimeReceiver",
+  "name": "伯斯顿 Prime 枪机",
+  "en": "Burston Prime Receiver",
+  "slug": "burston_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeFangBlade",
+  "name": "狼牙 Prime 刀刃",
+  "en": "Fang Prime Blade",
+  "slug": "fang_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VaubanPrimeHelmetBlueprint",
+  "name": "Vauban Prime 头部神经光元 蓝图",
+  "en": "Vauban Prime Neuroptics Blueprint",
+  "slug": "vauban_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeHikouStars",
+  "name": "飞扬 Prime 星镖",
+  "en": "Hikou Prime Stars",
+  "slug": "hikou_prime_stars",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NovaPrimeHelmetBlueprint",
+  "name": "Nova Prime 头部神经光元 蓝图",
+  "en": "Nova Prime Neuroptics Blueprint",
+  "slug": "nova_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NovaPrimeChassisBlueprint",
+  "name": "Nova Prime 机体 蓝图",
+  "en": "Nova Prime Chassis Blueprint",
+  "slug": "nova_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NovaPrimeBlueprint",
+  "name": "Nova Prime 蓝图",
+  "en": "Nova Prime Blueprint",
+  "slug": "nova_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/FrostPrimeHelmetBlueprint",
+  "name": "Frost Prime 头部神经光元 蓝图",
+  "en": "Frost Prime Neuroptics Blueprint",
+  "slug": "frost_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TrinityPrimeBlueprint",
+  "name": "Trinity Prime 蓝图",
+  "en": "Trinity Prime Blueprint",
+  "slug": "trinity_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SybarisPrimeBarrel",
+  "name": "席芭莉丝 Prime 枪管",
+  "en": "Sybaris Prime Barrel",
+  "slug": "sybaris_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BansheePrimeChassisBlueprint",
+  "name": "Banshee Prime 机体 蓝图",
+  "en": "Banshee Prime Chassis Blueprint",
+  "slug": "banshee_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WukongPrimeChassisBlueprint",
+  "name": "Wukong Prime 机体 蓝图",
+  "en": "Wukong Prime Chassis Blueprint",
+  "slug": "wukong_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HydroidPrimeHelmetBlueprint",
+  "name": "Hydroid Prime 头部神经光元 蓝图",
+  "en": "Hydroid Prime Neuroptics Blueprint",
+  "slug": "hydroid_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DestrezaPrimeHandle",
+  "name": "技巧之剑 Prime 握柄",
+  "en": "Destreza Prime Handle",
+  "slug": "destreza_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoltorPrimeReceiver",
+  "name": "螺钉步枪 Prime 枪机",
+  "en": "Boltor Prime Receiver",
+  "slug": "boltor_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoltorPrimeStock",
+  "name": "螺钉步枪 Prime 枪托",
+  "en": "Boltor Prime Stock",
+  "slug": "boltor_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeTigrisBarrel",
+  "name": "猛虎 Prime 枪管",
+  "en": "Tigris Prime Barrel",
+  "slug": "tigris_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SomaPrimeReceiver",
+  "name": "月神 Prime 枪机",
+  "en": "Soma Prime Receiver",
+  "slug": "soma_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SomaPrimeStock",
+  "name": "月神 Prime 枪托",
+  "en": "Soma Prime Stock",
+  "slug": "soma_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SilvaAegisPrimeHandle",
+  "name": "席瓦 & 神盾 Prime 握柄",
+  "en": "Silva & Aegis Prime Hilt",
+  "slug": "silva_and_aegis_prime_hilt",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HydroidPrimeChassisBlueprint",
+  "name": "Hydroid Prime 机体 蓝图",
+  "en": "Hydroid Prime Chassis Blueprint",
+  "slug": "hydroid_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AklexPrimeBlueprint",
+  "name": "雷克斯双枪 Prime 蓝图",
+  "en": "Aklex Prime Blueprint",
+  "slug": "aklex_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeBallisticaBlueprint",
+  "name": "布里斯提卡 Prime 蓝图",
+  "en": "Ballistica Prime Blueprint",
+  "slug": "ballistica_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/NinkondiPrimeBlueprint",
+  "name": "降灵追猎者 Prime 蓝图",
+  "en": "Ninkondi Prime Blueprint",
+  "slug": "ninkondi_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZhugePrimeBarrel",
+  "name": "诸葛连弩 Prime 枪管",
+  "en": "Zhuge Prime Barrel",
+  "slug": "zhuge_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NinkondiPrimeHandle",
+  "name": "降灵追猎者 Prime 握柄",
+  "en": "Ninkondi Prime Handle",
+  "slug": "ninkondi_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeScindoHandle",
+  "name": "分裂斩斧 Prime 握柄",
+  "en": "Scindo Prime Handle",
+  "slug": "scindo_prime_handle",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RubicoPrimeBarrel",
+  "name": "绝路 Prime 枪管",
+  "en": "Rubico Prime Barrel",
+  "slug": "rubico_prime_barrel",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LokiPrimeBlueprint",
+  "name": "Loki Prime 蓝图",
+  "en": "Loki Prime Blueprint",
+  "slug": "loki_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeDualKamasBlueprint",
+  "name": "双短柄战镰 Prime 蓝图",
+  "en": "Dual Kamas Prime Blueprint",
+  "slug": "dual_kamas_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LatronPrimeBarrel",
+  "name": "拉特昂 Prime 枪管",
+  "en": "Latron Prime Barrel",
+  "slug": "latron_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NekrosPrimeHelmetBlueprint",
+  "name": "Nekros Prime 头部神经光元 蓝图",
+  "en": "Nekros Prime Neuroptics Blueprint",
+  "slug": "nekros_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BoarPrimeBlueprint",
+  "name": "野猪 Prime 蓝图",
+  "en": "Boar Prime Blueprint",
+  "slug": "boar_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TiberonPrimeBlueprint",
+  "name": "狂鲨 Prime 蓝图",
+  "en": "Tiberon Prime Blueprint",
+  "slug": "tiberon_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SarynPrimeBlueprint",
+  "name": "Saryn Prime 蓝图",
+  "en": "Saryn Prime Blueprint",
+  "slug": "saryn_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBallisticaReceiver",
+  "name": "布里斯提卡 Prime 枪机",
+  "en": "Ballistica Prime Receiver",
+  "slug": "ballistica_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KogakePrimeGauntlet",
+  "name": "科加基 Prime 拳套",
+  "en": "Kogake Prime Gauntlet",
+  "slug": "kogake_prime_gauntlet",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ZephyrPrimeBlueprint",
+  "name": "Zephyr Prime 蓝图",
+  "en": "Zephyr Prime Blueprint",
+  "slug": "zephyr_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ValkyrPrimeHelmetBlueprint",
+  "name": "Valkyr Prime 头部神经光元 蓝图",
+  "en": "Valkyr Prime Neuroptics Blueprint",
+  "slug": "valkyr_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeVenkaClawsBlueprint",
+  "name": "凯旋之爪 Prime 蓝图",
+  "en": "Venka Prime Blueprint",
+  "slug": "venka_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/Prime1HShotgunBlueprint",
+  "name": "悦音 Prime 蓝图",
+  "en": "Euphona Prime Blueprint",
+  "slug": "euphona_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDualKamasHandle",
+  "name": "双短柄战镰 Prime 握柄",
+  "en": "Dual Kamas Prime Handle",
+  "slug": "dual_kamas_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Kubrow/Collars/PrimeKubrowCollarABuckleComponent",
+  "name": "喀婆萨 Prime 项圈扣",
+  "en": "Kavasa Prime Buckle",
+  "slug": "kavasa_prime_buckle",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Kubrow/Collars/PrimeKubrowCollarABandComponent",
+  "name": "喀婆萨 Prime 项圈带",
+  "en": "Kavasa Prime Band",
+  "slug": "kavasa_prime_band",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkbroncoPrimeLink",
+  "name": "野马双枪 Prime 连接器",
+  "en": "Akbronco Prime Link",
+  "slug": "akbronco_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordHandle",
+  "name": "达克拉 Prime 握柄",
+  "en": "Dakra Prime Handle",
+  "slug": "dakra_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SomaPrimeBarrel",
+  "name": "月神 Prime 枪管",
+  "en": "Soma Prime Barrel",
+  "slug": "soma_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MagPrimeHelmetBlueprint",
+  "name": "Mag Prime 头部神经光元 蓝图",
+  "en": "Mag Prime Neuroptics Blueprint",
+  "slug": "mag_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AshPrimeChassisBlueprint",
+  "name": "Ash Prime 机体 蓝图",
+  "en": "Ash Prime Chassis Blueprint",
+  "slug": "ash_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeTigrisBlueprint",
+  "name": "猛虎 Prime 蓝图",
+  "en": "Tigris Prime Blueprint",
+  "slug": "tigris_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AshPrimeSystemsBlueprint",
+  "name": "Ash Prime 系统 蓝图",
+  "en": "Ash Prime Systems Blueprint",
+  "slug": "ash_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MagPrimeSystemsBlueprint",
+  "name": "Mag Prime 系统 蓝图",
+  "en": "Mag Prime Systems Blueprint",
+  "slug": "mag_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VectisPrimeReceiver",
+  "name": "守望者 Prime 枪机",
+  "en": "Vectis Prime Receiver",
+  "slug": "vectis_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoOrnament",
+  "name": "玻之武杖 Prime 饰物",
+  "en": "Bo Prime Ornament",
+  "slug": "bo_prime_ornament",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeWyrmCarapace",
+  "name": "蛟龙 Prime 外壳",
+  "en": "Wyrm Prime Carapace",
+  "slug": "wyrm_prime_carapace",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SybarisPrimeBlueprint",
+  "name": "席芭莉丝 Prime 蓝图",
+  "en": "Sybaris Prime Blueprint",
+  "slug": "sybaris_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WukongPrimeBlueprint",
+  "name": "Wukong Prime 蓝图",
+  "en": "Wukong Prime Blueprint",
+  "slug": "wukong_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WukongPrimeSystemsBlueprint",
+  "name": "Wukong Prime 系统 蓝图",
+  "en": "Wukong Prime Systems Blueprint",
+  "slug": "wukong_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZhugePrimeString",
+  "name": "诸葛连弩 Prime 弓弦",
+  "en": "Zhuge Prime String",
+  "slug": "zhuge_prime_string",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DestrezaPrimeBlade",
+  "name": "技巧之剑 Prime 刀刃",
+  "en": "Destreza Prime Blade",
+  "slug": "destreza_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AklexPrimeLink",
+  "name": "雷克斯双枪 Prime 连接器",
+  "en": "Aklex Prime Link",
+  "slug": "aklex_prime_link",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BansheePrimeSystemsBlueprint",
+  "name": "Banshee Prime 系统 蓝图",
+  "en": "Banshee Prime Systems Blueprint",
+  "slug": "banshee_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HydroidPrimeBlueprint",
+  "name": "Hydroid Prime 蓝图",
+  "en": "Hydroid Prime Blueprint",
+  "slug": "hydroid_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EquinoxPrimeSystemsBlueprint",
+  "name": "Equinox Prime 系统 蓝图",
+  "en": "Equinox Prime Systems Blueprint",
+  "slug": "equinox_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BowPrimeBlueprint",
+  "name": "帕里斯 Prime 蓝图",
+  "en": "Paris Prime Blueprint",
+  "slug": "paris_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkvastoPrimeBlueprint",
+  "name": "瓦斯托双枪 Prime 蓝图",
+  "en": "Akvasto Prime Blueprint",
+  "slug": "akvasto_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkvastoPrimeLink",
+  "name": "瓦斯托双枪 Prime 连接器",
+  "en": "Akvasto Prime Link",
+  "slug": "akvasto_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PolearmPrimeBlueprint",
+  "name": "欧特鲁斯 Prime 蓝图",
+  "en": "Orthos Prime Blueprint",
+  "slug": "orthos_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBowGrip",
+  "name": "帕里斯 Prime 弓身",
+  "en": "Paris Prime Grip",
+  "slug": "paris_prime_grip",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MesaPrimeBlueprint",
+  "name": "Mesa Prime 蓝图",
+  "en": "Mesa Prime Blueprint",
+  "slug": "mesa_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EquinoxPrimeHelmetBlueprint",
+  "name": "Equinox Prime 头部神经光元 蓝图",
+  "en": "Equinox Prime Neuroptics Blueprint",
+  "slug": "equinox_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/RedeemerPrimeBlueprint",
+  "name": "救赎者 Prime 蓝图",
+  "en": "Redeemer Prime Blueprint",
+  "slug": "redeemer_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TipedoPrimeBlueprint",
+  "name": "提佩多 Prime 蓝图",
+  "en": "Tipedo Prime Blueprint",
+  "slug": "tipedo_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BroncoPrimeReceiver",
+  "name": "野马 Prime 枪机",
+  "en": "Bronco Prime Receiver",
+  "slug": "bronco_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BurstonPrimeBlueprint",
+  "name": "伯斯顿 Prime 蓝图",
+  "en": "Burston Prime Blueprint",
+  "slug": "burston_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BurstonPrimeStock",
+  "name": "伯斯顿 Prime 枪托",
+  "en": "Burston Prime Stock",
+  "slug": "burston_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeHikouBlueprint",
+  "name": "飞扬 Prime 蓝图",
+  "en": "Hikou Prime Blueprint",
+  "slug": "hikou_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VoltPrimeBlueprint",
+  "name": "Volt Prime 蓝图",
+  "en": "Volt Prime Blueprint",
+  "slug": "volt_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EmberPrimeChassisBlueprint",
+  "name": "Ember Prime 机体 蓝图",
+  "en": "Ember Prime Chassis Blueprint",
+  "slug": "ember_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RhinoPrimeChassisBlueprint",
+  "name": "Rhino Prime 机体 蓝图",
+  "en": "Rhino Prime Chassis Blueprint",
+  "slug": "rhino_prime_chassis_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NekrosPrimeChassisBlueprint",
+  "name": "Nekros Prime 机体 蓝图",
+  "en": "Nekros Prime Chassis Blueprint",
+  "slug": "nekros_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AtlasPrimeChassisBlueprint",
+  "name": "Atlas Prime 机体 蓝图",
+  "en": "Atlas Prime Chassis Blueprint",
+  "slug": "atlas_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDethcubeCarapace",
+  "name": "死亡魔方 Prime 外壳",
+  "en": "Dethcube Prime Carapace",
+  "slug": "dethcube_prime_carapace",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDethcubeCerebrum",
+  "name": "死亡魔方 Prime 头部",
+  "en": "Dethcube Prime Cerebrum",
+  "slug": "dethcube_prime_cerebrum",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TekkoPrimeGauntlet",
+  "name": "铁钩手甲 Prime 拳套",
+  "en": "Tekko Prime Gauntlet",
+  "slug": "tekko_prime_gauntlet",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/PrimeDethcubeSentinelBlueprint",
+  "name": "死亡魔方 Prime 蓝图",
+  "en": "Dethcube Prime Blueprint",
+  "slug": "dethcube_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LimboPrimeSystemsBlueprint",
+  "name": "Limbo Prime 系统 蓝图",
+  "en": "Limbo Prime Systems Blueprint",
+  "slug": "limbo_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/IvaraPrimeHelmetBlueprint",
+  "name": "Ivara Prime 头部神经光元 蓝图",
+  "en": "Ivara Prime Neuroptics Blueprint",
+  "slug": "ivara_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/IvaraPrimeChassisBlueprint",
+  "name": "Ivara Prime 机体 蓝图",
+  "en": "Ivara Prime Chassis Blueprint",
+  "slug": "ivara_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/IvaraPrimeSystemsBlueprint",
+  "name": "Ivara Prime 系统 蓝图",
+  "en": "Ivara Prime Systems Blueprint",
+  "slug": "ivara_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BazaPrimeBlueprint",
+  "name": "苍鹰 Prime 蓝图",
+  "en": "Baza Prime Blueprint",
+  "slug": "baza_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AksomatiPrimeLink",
+  "name": "轻灵月神双枪 Prime 连接器",
+  "en": "Aksomati Prime Link",
+  "slug": "aksomati_prime_link",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BazaPrimeStock",
+  "name": "苍鹰 Prime 枪托",
+  "en": "Baza Prime Stock",
+  "slug": "baza_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AksomatiPrimeReceiver",
+  "name": "轻灵月神双枪 Prime 枪机",
+  "en": "Aksomati Prime Receiver",
+  "slug": "aksomati_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GramPrimeHandle",
+  "name": "格拉姆 Prime 握柄",
+  "en": "Gram Prime Handle",
+  "slug": "gram_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/PrimeHeliosSentinelBlueprint",
+  "name": "赫利俄斯 Prime 蓝图",
+  "en": "Helios Prime Blueprint",
+  "slug": "helios_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeReceiver",
+  "name": "瓦斯托 Prime 枪机",
+  "en": "Vasto Prime Receiver",
+  "slug": "vasto_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TipedoPrimeOrnament",
+  "name": "提佩多 Prime 饰物",
+  "en": "Tipedo Prime Ornament",
+  "slug": "tipedo_prime_ornament",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StradavarPrimeReceiver",
+  "name": "斯特拉迪瓦 Prime 枪机",
+  "en": "Stradavar Prime Receiver",
+  "slug": "stradavar_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeWyrmCerebrum",
+  "name": "蛟龙 Prime 头部",
+  "en": "Wyrm Prime Cerebrum",
+  "slug": "wyrm_prime_cerebrum",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/LexPrimeBlueprint",
+  "name": "雷克斯 Prime 蓝图",
+  "en": "Lex Prime Blueprint",
+  "slug": "lex_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimePolearmHandle",
+  "name": "欧特鲁斯 Prime 握柄",
+  "en": "Orthos Prime Handle",
+  "slug": "orthos_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeScytheBlade",
+  "name": "收割者 Prime 刀刃",
+  "en": "Reaper Prime Blade",
+  "slug": "reaper_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeScindoBlueprint",
+  "name": "分裂斩斧 Prime 蓝图",
+  "en": "Scindo Prime Blueprint",
+  "slug": "scindo_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EmberPrimeSystemsBlueprint",
+  "name": "Ember Prime 系统 蓝图",
+  "en": "Ember Prime Systems Blueprint",
+  "slug": "ember_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/FrostPrimeChassisBlueprint",
+  "name": "Frost Prime 机体 蓝图",
+  "en": "Frost Prime Chassis Blueprint",
+  "slug": "frost_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RhinoPrimeSystemsBlueprint",
+  "name": "Rhino Prime 系统 蓝图",
+  "en": "Rhino Prime Systems Blueprint",
+  "slug": "rhino_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EmberPrimeBlueprint",
+  "name": "Ember Prime 蓝图",
+  "en": "Ember Prime Blueprint",
+  "slug": "ember_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AshPrimeBlueprint",
+  "name": "Ash Prime 蓝图",
+  "en": "Ash Prime Blueprint",
+  "slug": "ash_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Kubrow/Collars/PrimeKubrowCollarABlueprint",
+  "name": "喀婆萨 Prime 库狛项圈 蓝图",
+  "en": "Kavasa Prime Kubrow Collar Blueprint",
+  "slug": "kavasa_prime_kubrow_collar_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VaubanPrimeBlueprint",
+  "name": "Vauban Prime 蓝图",
+  "en": "Vauban Prime Blueprint",
+  "slug": "vauban_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCarrierCarapace",
+  "name": "搬运者 Prime 外壳",
+  "en": "Carrier Prime Carapace",
+  "slug": "carrier_prime_carapace",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AnkyrosPrimeBlueprint",
+  "name": "甲龙双拳 Prime 蓝图",
+  "en": "Ankyros Prime Blueprint",
+  "slug": "ankyros_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoarPrimeBarrel",
+  "name": "野猪 Prime 枪管",
+  "en": "Boar Prime Barrel",
+  "slug": "boar_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OberonPrimeChassisBlueprint",
+  "name": "Oberon Prime 机体 蓝图",
+  "en": "Oberon Prime Chassis Blueprint",
+  "slug": "oberon_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SilvaAegisPrimeBlade",
+  "name": "席瓦 & 神盾 Prime 刀刃",
+  "en": "Silva & Aegis Prime Blade",
+  "slug": "silva_and_aegis_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BoltorPrimeBlueprint",
+  "name": "螺钉步枪 Prime 蓝图",
+  "en": "Boltor Prime Blueprint",
+  "slug": "boltor_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OberonPrimeSystemsBlueprint",
+  "name": "Oberon Prime 系统 蓝图",
+  "en": "Oberon Prime Systems Blueprint",
+  "slug": "oberon_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BazaPrimeReceiver",
+  "name": "苍鹰 Prime 枪机",
+  "en": "Baza Prime Receiver",
+  "slug": "baza_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeGalatineBlueprint",
+  "name": "迦伦提恩 Prime 蓝图",
+  "en": "Galatine Prime Blueprint",
+  "slug": "galatine_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BansheePrimeHelmetBlueprint",
+  "name": "Banshee Prime 头部神经光元 蓝图",
+  "en": "Banshee Prime Neuroptics Blueprint",
+  "slug": "banshee_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeScytheHandle",
+  "name": "收割者 Prime 握柄",
+  "en": "Reaper Prime Handle",
+  "slug": "reaper_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SicarusPrimeBarrel",
+  "name": "暗杀者 Prime 枪管",
+  "en": "Sicarus Prime Barrel",
+  "slug": "sicarus_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BratonPrimeBarrel",
+  "name": "布莱顿 Prime 枪管",
+  "en": "Braton Prime Barrel",
+  "slug": "braton_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBowString",
+  "name": "帕里斯 Prime 弓弦",
+  "en": "Paris Prime String",
+  "slug": "paris_prime_string",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SicarusPrimeReceiver",
+  "name": "暗杀者 Prime 枪机",
+  "en": "Sicarus Prime Receiver",
+  "slug": "sicarus_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeBlade",
+  "name": "战刃 Prime 刀刃",
+  "en": "Glaive Prime Blade",
+  "slug": "glaive_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkstilettoPrimeBlueprint",
+  "name": "史提托双枪 Prime 蓝图",
+  "en": "Akstiletto Prime Blueprint",
+  "slug": "akstiletto_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkstilettoPrimeBarrel",
+  "name": "史提托双枪 Prime 枪管",
+  "en": "Akstiletto Prime Barrel",
+  "slug": "akstiletto_prime_barrel",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkstilettoPrimeReceiver",
+  "name": "史提托双枪 Prime 枪机",
+  "en": "Akstiletto Prime Receiver",
+  "slug": "akstiletto_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkboltoPrimeReceiver",
+  "name": "螺钉双枪 Prime 枪机",
+  "en": "Akbolto Prime Receiver",
+  "slug": "akbolto_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBowUpperLimb",
+  "name": "帕里斯 Prime 上弓臂",
+  "en": "Paris Prime Upper Limb",
+  "slug": "paris_prime_upper_limb",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkboltoPrimeBlueprint",
+  "name": "螺钉双枪 Prime 蓝图",
+  "en": "Akbolto Prime Blueprint",
+  "slug": "akbolto_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SilvaAegisPrimeBlueprint",
+  "name": "席瓦 & 神盾 Prime 蓝图",
+  "en": "Silva & Aegis Prime Blueprint",
+  "slug": "silva_and_aegis_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeScindoBlade",
+  "name": "分裂斩斧 Prime 刀刃",
+  "en": "Scindo Prime Blade",
+  "slug": "scindo_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/Prime1HShotgunBarrel",
+  "name": "悦音 Prime 枪管",
+  "en": "Euphona Prime Barrel",
+  "slug": "euphona_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MagPrimeBlueprint",
+  "name": "Mag Prime 蓝图",
+  "en": "Mag Prime Blueprint",
+  "slug": "mag_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/FrostPrimeSystemsBlueprint",
+  "name": "Frost Prime 系统 蓝图",
+  "en": "Frost Prime Systems Blueprint",
+  "slug": "frost_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeHeliosCerebrum",
+  "name": "赫利俄斯 Prime 头部",
+  "en": "Helios Prime Cerebrum",
+  "slug": "helios_prime_cerebrum",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBowLowerLimb",
+  "name": "帕里斯 Prime 下弓臂",
+  "en": "Paris Prime Lower Limb",
+  "slug": "paris_prime_lower_limb",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/EquinoxPrimeChassisBlueprint",
+  "name": "Equinox Prime 机体 蓝图",
+  "en": "Equinox Prime Chassis Blueprint",
+  "slug": "equinox_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/StradavarPrimeBlueprint",
+  "name": "斯特拉迪瓦 Prime 蓝图",
+  "en": "Stradavar Prime Blueprint",
+  "slug": "stradavar_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TitaniaPrimeHelmetBlueprint",
+  "name": "Titania Prime 头部神经光元 蓝图",
+  "en": "Titania Prime Neuroptics Blueprint",
+  "slug": "titania_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PangolinPrimeBlade",
+  "name": "鲮鲤剑 Prime 刀刃",
+  "en": "Pangolin Prime Blade",
+  "slug": "pangolin_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TitaniaPrimeBlueprint",
+  "name": "Titania Prime 蓝图",
+  "en": "Titania Prime Blueprint",
+  "slug": "titania_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BansheePrimeBlueprint",
+  "name": "Banshee Prime 蓝图",
+  "en": "Banshee Prime Blueprint",
+  "slug": "banshee_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ValkyrPrimeChassisBlueprint",
+  "name": "Valkyr Prime 机体 蓝图",
+  "en": "Valkyr Prime Chassis Blueprint",
+  "slug": "valkyr_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeCernosBlueprint",
+  "name": "西诺斯 Prime 蓝图",
+  "en": "Cernos Prime Blueprint",
+  "slug": "cernos_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCernosLowerLimb",
+  "name": "西诺斯 Prime 下弓臂",
+  "en": "Cernos Prime Lower Limb",
+  "slug": "cernos_prime_lower_limb",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCernosUpperLimb",
+  "name": "西诺斯 Prime 上弓臂",
+  "en": "Cernos Prime Upper Limb",
+  "slug": "cernos_prime_upper_limb",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCernosGrip",
+  "name": "西诺斯 Prime 弓身",
+  "en": "Cernos Prime Grip",
+  "slug": "cernos_prime_grip",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BurstonPrimeBarrel",
+  "name": "伯斯顿 Prime 枪管",
+  "en": "Burston Prime Barrel",
+  "slug": "burston_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VoltPrimeSystemsBlueprint",
+  "name": "Volt Prime 系统 蓝图",
+  "en": "Volt Prime Systems Blueprint",
+  "slug": "volt_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordBlade",
+  "name": "达克拉 Prime 刀刃",
+  "en": "Dakra Prime Blade",
+  "slug": "dakra_prime_blade",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeDisc",
+  "name": "战刃 Prime 圆盘",
+  "en": "Glaive Prime Disc",
+  "slug": "glaive_prime_disc",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HydroidPrimeSystemsBlueprint",
+  "name": "Hydroid Prime 系统 蓝图",
+  "en": "Hydroid Prime Systems Blueprint",
+  "slug": "hydroid_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LatronPrimeReceiver",
+  "name": "拉特昂 Prime 枪机",
+  "en": "Latron Prime Receiver",
+  "slug": "latron_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LatronPrimeStock",
+  "name": "拉特昂 Prime 枪托",
+  "en": "Latron Prime Stock",
+  "slug": "latron_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LexPrimeBarrel",
+  "name": "雷克斯 Prime 枪管",
+  "en": "Lex Prime Barrel",
+  "slug": "lex_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SybarisPrimeReceiver",
+  "name": "席芭莉丝 Prime 枪机",
+  "en": "Sybaris Prime Receiver",
+  "slug": "sybaris_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/InarosPrimeChassisBlueprint",
+  "name": "Inaros Prime 机体 蓝图",
+  "en": "Inaros Prime Chassis Blueprint",
+  "slug": "inaros_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/InarosPrimeHelmetBlueprint",
+  "name": "Inaros Prime 头部神经光元 蓝图",
+  "en": "Inaros Prime Neuroptics Blueprint",
+  "slug": "inaros_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/InarosPrimeBlueprint",
+  "name": "Inaros Prime 蓝图",
+  "en": "Inaros Prime Blueprint",
+  "slug": "inaros_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/InarosPrimeSystemsBlueprint",
+  "name": "Inaros Prime 系统 蓝图",
+  "en": "Inaros Prime Systems Blueprint",
+  "slug": "inaros_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PantheraPrimeStock",
+  "name": "猎豹 Prime 枪托",
+  "en": "Panthera Prime Stock",
+  "slug": "panthera_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KarystPrimeHandle",
+  "name": "凯洛斯特 Prime 握柄",
+  "en": "Karyst Prime Handle",
+  "slug": "karyst_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PantheraPrimeBarrel",
+  "name": "猎豹 Prime 枪管",
+  "en": "Panthera Prime Barrel",
+  "slug": "panthera_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PantheraPrimeReceiver",
+  "name": "猎豹 Prime 枪机",
+  "en": "Panthera Prime Receiver",
+  "slug": "panthera_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PantheraPrimeBlueprint",
+  "name": "猎豹 Prime 蓝图",
+  "en": "Panthera Prime Blueprint",
+  "slug": "panthera_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KarystPrimeBlueprint",
+  "name": "凯洛斯特 Prime 蓝图",
+  "en": "Karyst Prime Blueprint",
+  "slug": "karyst_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KarystPrimeBlade",
+  "name": "凯洛斯特 Prime 刀刃",
+  "en": "Karyst Prime Blade",
+  "slug": "karyst_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BratonPrimeStock",
+  "name": "布莱顿 Prime 枪托",
+  "en": "Braton Prime Stock",
+  "slug": "braton_prime_stock",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeCronusLongSwordBlueprint",
+  "name": "达克拉 Prime 蓝图",
+  "en": "Dakra Prime Blueprint",
+  "slug": "dakra_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/GlaivePrimeBlueprint",
+  "name": "战刃 Prime 蓝图",
+  "en": "Glaive Prime Blueprint",
+  "slug": "glaive_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkstilettoPrimeLink",
+  "name": "史提托双枪 Prime 连接器",
+  "en": "Akstiletto Prime Link",
+  "slug": "akstiletto_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OberonPrimeBlueprint",
+  "name": "Oberon Prime 蓝图",
+  "en": "Oberon Prime Blueprint",
+  "slug": "oberon_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCernosString",
+  "name": "西诺斯 Prime 弓弦",
+  "en": "Cernos Prime String",
+  "slug": "cernos_prime_string",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ValkyrPrimeBlueprint",
+  "name": "Valkyr Prime 蓝图",
+  "en": "Valkyr Prime Blueprint",
+  "slug": "valkyr_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeVenkaClawsBlade",
+  "name": "凯旋之爪 Prime 爪刃",
+  "en": "Venka Prime Blades",
+  "slug": "venka_prime_blades",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/ArchwingRecipes/PrimeArchwing/PrimeArchwingBlueprint",
+  "name": "陨蜓 Prime 蓝图",
+  "en": "Odonata Prime Blueprint",
+  "slug": "odonata_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SarynPrimeHelmetBlueprint",
+  "name": "Saryn Prime 头部神经光元 蓝图",
+  "en": "Saryn Prime Neuroptics Blueprint",
+  "slug": "saryn_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeNamiSkylaBlade",
+  "name": "海波斯库拉对剑 Prime 刀刃",
+  "en": "Nami Skyla Prime Blade",
+  "slug": "nami_skyla_prime_blade",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KronenPrimeHandle",
+  "name": "皇家拐刃 Prime 握柄",
+  "en": "Kronen Prime Handle",
+  "slug": "kronen_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoarPrimeReceiver",
+  "name": "野猪 Prime 枪机",
+  "en": "Boar Prime Receiver",
+  "slug": "boar_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoarPrimeStock",
+  "name": "野猪 Prime 枪托",
+  "en": "Boar Prime Stock",
+  "slug": "boar_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KogakePrimeBoot",
+  "name": "科加基 Prime 靴子",
+  "en": "Kogake Prime Boot",
+  "slug": "kogake_prime_boot",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkboltoPrimeLink",
+  "name": "螺钉双枪 Prime 连接器",
+  "en": "Akbolto Prime Link",
+  "slug": "akbolto_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkboltoPrimeBarrel",
+  "name": "螺钉双枪 Prime 枪管",
+  "en": "Akbolto Prime Barrel",
+  "slug": "akbolto_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SicarusPrimeBlueprint",
+  "name": "暗杀者 Prime 蓝图",
+  "en": "Sicarus Prime Blueprint",
+  "slug": "sicarus_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/FangPrimeBlueprint",
+  "name": "狼牙 Prime 蓝图",
+  "en": "Fang Prime Blueprint",
+  "slug": "fang_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VaubanPrimeChassisBlueprint",
+  "name": "Vauban Prime 机体 蓝图",
+  "en": "Vauban Prime Chassis Blueprint",
+  "slug": "vauban_prime_chassis_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/LatronPrimeBlueprint",
+  "name": "拉特昂 Prime 蓝图",
+  "en": "Latron Prime Blueprint",
+  "slug": "latron_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/BratonPrimeBlueprint",
+  "name": "布莱顿 Prime 蓝图",
+  "en": "Braton Prime Blueprint",
+  "slug": "braton_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeNikanaHandle",
+  "name": "侍刃 Prime 握柄",
+  "en": "Nikana Prime Hilt",
+  "slug": "nikana_prime_hilt",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ValkyrPrimeSystemsBlueprint",
+  "name": "Valkyr Prime 系统 蓝图",
+  "en": "Valkyr Prime Systems Blueprint",
+  "slug": "valkyr_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeVenkaClawsGauntlet",
+  "name": "凯旋之爪 Prime 手套",
+  "en": "Venka Prime Gauntlet",
+  "slug": "venka_prime_gauntlet",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkbroncoPrimeBlueprint",
+  "name": "野马双枪 Prime 蓝图",
+  "en": "Akbronco Prime Blueprint",
+  "slug": "akbronco_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/Prime1HShotgunReceiver",
+  "name": "悦音 Prime 枪机",
+  "en": "Euphona Prime Receiver",
+  "slug": "euphona_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCarrierSystems",
+  "name": "搬运者 Prime 系统",
+  "en": "Carrier Prime Systems",
+  "slug": "carrier_prime_systems",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeLiDaggerBlueprint",
+  "name": "旋刃飞刀 Prime 蓝图",
+  "en": "Spira Prime Blueprint",
+  "slug": "spira_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeHeliosSystems",
+  "name": "赫利俄斯 Prime 系统",
+  "en": "Helios Prime Systems",
+  "slug": "helios_prime_systems",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MiragePrimeSystemsBlueprint",
+  "name": "Mirage Prime 系统 蓝图",
+  "en": "Mirage Prime Systems Blueprint",
+  "slug": "mirage_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MiragePrimeBlueprint",
+  "name": "Mirage Prime 蓝图",
+  "en": "Mirage Prime Blueprint",
+  "slug": "mirage_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/FragorPrimeHead",
+  "name": "重击巨锤 Prime 锤头",
+  "en": "Fragor Prime Head",
+  "slug": "fragor_prime_head",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VectisPrimeBlueprint",
+  "name": "守望者 Prime 蓝图",
+  "en": "Vectis Prime Blueprint",
+  "slug": "vectis_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TekkoPrimeBlade",
+  "name": "铁钩手甲 Prime 刀刃",
+  "en": "Tekko Prime Blade",
+  "slug": "tekko_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TekkoPrimeBlueprint",
+  "name": "铁钩手甲 Prime 蓝图",
+  "en": "Tekko Prime Blueprint",
+  "slug": "tekko_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NezhaPrimeBlueprint",
+  "name": "Nezha Prime 蓝图",
+  "en": "Nezha Prime Blueprint",
+  "slug": "nezha_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/GuandaoPrimeBlueprint",
+  "name": "关刀 Prime 蓝图",
+  "en": "Guandao Prime Blueprint",
+  "slug": "guandao_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MiragePrimeChassisBlueprint",
+  "name": "Mirage Prime 机体 蓝图",
+  "en": "Mirage Prime Chassis Blueprint",
+  "slug": "mirage_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KogakePrimeBlueprint",
+  "name": "科加基 Prime 蓝图",
+  "en": "Kogake Prime Blueprint",
+  "slug": "kogake_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SybarisPrimeStock",
+  "name": "席芭莉丝 Prime 枪托",
+  "en": "Sybaris Prime Stock",
+  "slug": "sybaris_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/GramPrimeBlueprint",
+  "name": "格拉姆 Prime 蓝图",
+  "en": "Gram Prime Blueprint",
+  "slug": "gram_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeLiDaggerHolster",
+  "name": "旋刃飞刀 Prime 镖袋",
+  "en": "Spira Prime Pouch",
+  "slug": "spira_prime_pouch",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/FragorPrimeBlueprint",
+  "name": "重击巨锤 Prime 蓝图",
+  "en": "Fragor Prime Blueprint",
+  "slug": "fragor_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/FragorPrimeHandle",
+  "name": "重击巨锤 Prime 握柄",
+  "en": "Fragor Prime Handle",
+  "slug": "fragor_prime_handle",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VaubanPrimeSystemsBlueprint",
+  "name": "Vauban Prime 系统 蓝图",
+  "en": "Vauban Prime Systems Blueprint",
+  "slug": "vauban_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCarrierCerebrum",
+  "name": "搬运者 Prime 头部",
+  "en": "Carrier Prime Cerebrum",
+  "slug": "carrier_prime_cerebrum",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SarynPrimeChassisBlueprint",
+  "name": "Saryn Prime 机体 蓝图",
+  "en": "Saryn Prime Chassis Blueprint",
+  "slug": "saryn_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TiberonPrimeReceiver",
+  "name": "狂鲨 Prime 枪机",
+  "en": "Tiberon Prime Receiver",
+  "slug": "tiberon_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BoltorPrimeBarrel",
+  "name": "螺钉步枪 Prime 枪管",
+  "en": "Boltor Prime Barrel",
+  "slug": "boltor_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BratonPrimeReceiver",
+  "name": "布莱顿 Prime 枪机",
+  "en": "Braton Prime Receiver",
+  "slug": "braton_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SarynPrimeSystemsBlueprint",
+  "name": "Saryn Prime 系统 蓝图",
+  "en": "Saryn Prime Systems Blueprint",
+  "slug": "saryn_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeNikanaBlueprint",
+  "name": "侍刃 Prime 蓝图",
+  "en": "Nikana Prime Blueprint",
+  "slug": "nikana_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeNikanaBlade",
+  "name": "侍刃 Prime 刀刃",
+  "en": "Nikana Prime Blade",
+  "slug": "nikana_prime_blade",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ZephyrPrimeHelmetBlueprint",
+  "name": "Zephyr Prime 头部神经光元 蓝图",
+  "en": "Zephyr Prime Neuroptics Blueprint",
+  "slug": "zephyr_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KronenPrimeBlueprint",
+  "name": "皇家拐刃 Prime 蓝图",
+  "en": "Kronen Prime Blueprint",
+  "slug": "kronen_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TiberonPrimeBarrel",
+  "name": "狂鲨 Prime 枪管",
+  "en": "Tiberon Prime Barrel",
+  "slug": "tiberon_prime_barrel",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KronenPrimeBlade",
+  "name": "皇家拐刃 Prime 刀刃",
+  "en": "Kronen Prime Blade",
+  "slug": "kronen_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MiragePrimeHelmetBlueprint",
+  "name": "Mirage Prime 头部神经光元 蓝图",
+  "en": "Mirage Prime Neuroptics Blueprint",
+  "slug": "mirage_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBallisticaUpperLimb",
+  "name": "布里斯提卡 Prime 上弓臂",
+  "en": "Ballistica Prime Upper Limb",
+  "slug": "ballistica_prime_upper_limb",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeNamiSkylaBlueprint",
+  "name": "海波斯库拉对剑 Prime 蓝图",
+  "en": "Nami Skyla Prime Blueprint",
+  "slug": "nami_skyla_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkjagaraPrimeLink",
+  "name": "觉醒双枪 Prime 连接器",
+  "en": "Akjagara Prime Link",
+  "slug": "akjagara_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StradavarPrimeBarrel",
+  "name": "斯特拉迪瓦 Prime 枪管",
+  "en": "Stradavar Prime Barrel",
+  "slug": "stradavar_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StradavarPrimeStock",
+  "name": "斯特拉迪瓦 Prime 枪托",
+  "en": "Stradavar Prime Stock",
+  "slug": "stradavar_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/ArchwingRecipes/PrimeArchwing/PrimeArchwingWingsBlueprint",
+  "name": "陨蜓 Prime 机翼 蓝图",
+  "en": "Odonata Prime Wings Blueprint",
+  "slug": "odonata_prime_wings_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TiberonPrimeStock",
+  "name": "狂鲨 Prime 枪托",
+  "en": "Tiberon Prime Stock",
+  "slug": "tiberon_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkjagaraPrimeBarrel",
+  "name": "觉醒双枪 Prime 枪管",
+  "en": "Akjagara Prime Barrel",
+  "slug": "akjagara_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RubicoPrimeReceiver",
+  "name": "绝路 Prime 枪机",
+  "en": "Rubico Prime Receiver",
+  "slug": "rubico_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeGalatineBlade",
+  "name": "迦伦提恩 Prime 刀刃",
+  "en": "Galatine Prime Blade",
+  "slug": "galatine_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RubicoPrimeStock",
+  "name": "绝路 Prime 枪托",
+  "en": "Rubico Prime Stock",
+  "slug": "rubico_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NekrosPrimeBlueprint",
+  "name": "Nekros Prime 蓝图",
+  "en": "Nekros Prime Blueprint",
+  "slug": "nekros_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TrinityPrimeSystemsBlueprint",
+  "name": "Trinity Prime 系统 蓝图",
+  "en": "Trinity Prime Systems Blueprint",
+  "slug": "trinity_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TitaniaPrimeChassisBlueprint",
+  "name": "Titania Prime 机体 蓝图",
+  "en": "Titania Prime Chassis Blueprint",
+  "slug": "titania_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorinthPrimeStock",
+  "name": "科林斯 Prime 枪托",
+  "en": "Corinth Prime Stock",
+  "slug": "corinth_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/CorinthPrimeBlueprint",
+  "name": "科林斯 Prime 蓝图",
+  "en": "Corinth Prime Blueprint",
+  "slug": "corinth_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TitaniaPrimeSystemsBlueprint",
+  "name": "Titania Prime 系统 蓝图",
+  "en": "Titania Prime Systems Blueprint",
+  "slug": "titania_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AtlasPrimeSystemsBlueprint",
+  "name": "Atlas Prime 系统 蓝图",
+  "en": "Atlas Prime Systems Blueprint",
+  "slug": "atlas_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AtlasPrimeHelmetBlueprint",
+  "name": "Atlas Prime 头部神经光元 蓝图",
+  "en": "Atlas Prime Neuroptics Blueprint",
+  "slug": "atlas_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/AtlasPrimeBlueprint",
+  "name": "Atlas Prime 蓝图",
+  "en": "Atlas Prime Blueprint",
+  "slug": "atlas_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDethcubeSystems",
+  "name": "死亡魔方 Prime 系统",
+  "en": "Dethcube Prime Systems",
+  "slug": "dethcube_prime_systems",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LimboPrimeBlueprint",
+  "name": "Limbo Prime 蓝图",
+  "en": "Limbo Prime Blueprint",
+  "slug": "limbo_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/DestrezaPrimeBlueprint",
+  "name": "技巧之剑 Prime 蓝图",
+  "en": "Destreza Prime Blueprint",
+  "slug": "destreza_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GramPrimeBlade",
+  "name": "格拉姆 Prime 刀刃",
+  "en": "Gram Prime Blade",
+  "slug": "gram_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LimboPrimeChassisBlueprint",
+  "name": "Limbo Prime 机体 蓝图",
+  "en": "Limbo Prime Chassis Blueprint",
+  "slug": "limbo_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeLiDaggerBlade",
+  "name": "旋刃飞刀 Prime 刀刃",
+  "en": "Spira Prime Blade",
+  "slug": "spira_prime_blade",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LexPrimeReceiver",
+  "name": "雷克斯 Prime 枪机",
+  "en": "Lex Prime Receiver",
+  "slug": "lex_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MesaPrimeHelmetBlueprint",
+  "name": "Mesa Prime 头部神经光元 蓝图",
+  "en": "Mesa Prime Neuroptics Blueprint",
+  "slug": "mesa_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeHandle",
+  "name": "救赎者 Prime 握柄",
+  "en": "Redeemer Prime Handle",
+  "slug": "redeemer_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/BazaPrimeBarrel",
+  "name": "苍鹰 Prime 枪管",
+  "en": "Baza Prime Barrel",
+  "slug": "baza_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AksomatiPrimeBarrel",
+  "name": "轻灵月神双枪 Prime 枪管",
+  "en": "Aksomati Prime Barrel",
+  "slug": "aksomati_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ZephyrPrimeSystemsBlueprint",
+  "name": "Zephyr Prime 系统 蓝图",
+  "en": "Zephyr Prime Systems Blueprint",
+  "slug": "zephyr_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LimboPrimeHelmetBlueprint",
+  "name": "Limbo Prime 头部神经光元 蓝图",
+  "en": "Limbo Prime Neuroptics Blueprint",
+  "slug": "limbo_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ChromaPrimeBlueprint",
+  "name": "Chroma Prime 蓝图",
+  "en": "Chroma Prime Blueprint",
+  "slug": "chroma_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MesaPrimeSystemsBlueprint",
+  "name": "Mesa Prime 系统 蓝图",
+  "en": "Mesa Prime Systems Blueprint",
+  "slug": "mesa_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/MesaPrimeChassisBlueprint",
+  "name": "Mesa Prime 机体 蓝图",
+  "en": "Mesa Prime Chassis Blueprint",
+  "slug": "mesa_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/RubicoPrimeBlueprint",
+  "name": "绝路 Prime 蓝图",
+  "en": "Rubico Prime Blueprint",
+  "slug": "rubico_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/TrinityPrimeChassisBlueprint",
+  "name": "Trinity Prime 机体 蓝图",
+  "en": "Trinity Prime Chassis Blueprint",
+  "slug": "trinity_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/IvaraPrimeBlueprint",
+  "name": "Ivara Prime 蓝图",
+  "en": "Ivara Prime Blueprint",
+  "slug": "ivara_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AksomatiPrimeBlueprint",
+  "name": "轻灵月神双枪 Prime 蓝图",
+  "en": "Aksomati Prime Blueprint",
+  "slug": "aksomati_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NekrosPrimeSystemsBlueprint",
+  "name": "Nekros Prime 系统 蓝图",
+  "en": "Nekros Prime Systems Blueprint",
+  "slug": "nekros_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ChromaPrimeSystemsBlueprint",
+  "name": "Chroma Prime 系统 蓝图",
+  "en": "Chroma Prime Systems Blueprint",
+  "slug": "chroma_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ChromaPrimeChassisBlueprint",
+  "name": "Chroma Prime 机体 蓝图",
+  "en": "Chroma Prime Chassis Blueprint",
+  "slug": "chroma_prime_chassis_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ChromaPrimeHelmetBlueprint",
+  "name": "Chroma Prime 头部神经光元 蓝图",
+  "en": "Chroma Prime Neuroptics Blueprint",
+  "slug": "chroma_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkjagaraPrimeBlueprint",
+  "name": "觉醒双枪 Prime 蓝图",
+  "en": "Akjagara Prime Blueprint",
+  "slug": "akjagara_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeGalatineHandle",
+  "name": "迦伦提恩 Prime 握柄",
+  "en": "Galatine Prime Handle",
+  "slug": "galatine_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDualKamasBlade",
+  "name": "双短柄战镰 Prime 刀刃",
+  "en": "Dual Kamas Prime Blade",
+  "slug": "dual_kamas_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PangolinPrimeHandle",
+  "name": "鲮鲤剑 Prime 握柄",
+  "en": "Pangolin Prime Handle",
+  "slug": "pangolin_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PangolinPrimeBlueprint",
+  "name": "鲮鲤剑 Prime 蓝图",
+  "en": "Pangolin Prime Blueprint",
+  "slug": "pangolin_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorinthPrimeBarrel",
+  "name": "科林斯 Prime 枪管",
+  "en": "Corinth Prime Barrel",
+  "slug": "corinth_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorinthPrimeReceiver",
+  "name": "科林斯 Prime 枪机",
+  "en": "Corinth Prime Receiver",
+  "slug": "corinth_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GuandaoPrimeBlade",
+  "name": "关刀 Prime 刀刃",
+  "en": "Guandao Prime Blade",
+  "slug": "guandao_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/ZaktiPrimeBlueprint",
+  "name": "毒芽 Prime 蓝图",
+  "en": "Zakti Prime Blueprint",
+  "slug": "zakti_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GuandaoPrimeHandle",
+  "name": "关刀 Prime 握柄",
+  "en": "Guandao Prime Handle",
+  "slug": "guandao_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZaktiPrimeBarrel",
+  "name": "毒芽 Prime 枪管",
+  "en": "Zakti Prime Barrel",
+  "slug": "zakti_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NezhaPrimeSystemsBlueprint",
+  "name": "Nezha Prime 系统 蓝图",
+  "en": "Nezha Prime Systems Blueprint",
+  "slug": "nezha_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NezhaPrimeChassisBlueprint",
+  "name": "Nezha Prime 机体 蓝图",
+  "en": "Nezha Prime Chassis Blueprint",
+  "slug": "nezha_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZaktiPrimeReceiver",
+  "name": "毒芽 Prime 枪机",
+  "en": "Zakti Prime Receiver",
+  "slug": "zakti_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NezhaPrimeHelmetBlueprint",
+  "name": "Nezha Prime 头部神经光元 蓝图",
+  "en": "Nezha Prime Neuroptics Blueprint",
+  "slug": "nezha_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OctaviaPrimeBlueprint",
+  "name": "Octavia Prime 蓝图",
+  "en": "Octavia Prime Blueprint",
+  "slug": "octavia_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TenoraPrimeBlueprint",
+  "name": "双簧管 Prime 蓝图",
+  "en": "Tenora Prime Blueprint",
+  "slug": "tenora_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TenoraPrimeReceiver",
+  "name": "双簧管 Prime 枪机",
+  "en": "Tenora Prime Receiver",
+  "slug": "tenora_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TenoraPrimeStock",
+  "name": "双簧管 Prime 枪托",
+  "en": "Tenora Prime Stock",
+  "slug": "tenora_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PanderoPrimeBarrel",
+  "name": "手鼓 Prime 枪管",
+  "en": "Pandero Prime Barrel",
+  "slug": "pandero_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TenoraPrimeBarrel",
+  "name": "双簧管 Prime 枪管",
+  "en": "Tenora Prime Barrel",
+  "slug": "tenora_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OctaviaPrimeChassisBlueprint",
+  "name": "Octavia Prime 机体 蓝图",
+  "en": "Octavia Prime Chassis Blueprint",
+  "slug": "octavia_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OctaviaPrimeHelmetBlueprint",
+  "name": "Octavia Prime 头部神经光元 蓝图",
+  "en": "Octavia Prime Neuroptics Blueprint",
+  "slug": "octavia_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PanderoPrimeReceiver",
+  "name": "手鼓 Prime 枪机",
+  "en": "Pandero Prime Receiver",
+  "slug": "pandero_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/OctaviaPrimeSystemsBlueprint",
+  "name": "Octavia Prime 系统 蓝图",
+  "en": "Octavia Prime Systems Blueprint",
+  "slug": "octavia_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PanderoPrimeBlueprint",
+  "name": "手鼓 Prime 蓝图",
+  "en": "Pandero Prime Blueprint",
+  "slug": "pandero_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VolnusPrimeHandle",
+  "name": "创伤 Prime 握柄",
+  "en": "Volnus Prime Handle",
+  "slug": "volnus_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VolnusPrimeHead",
+  "name": "创伤 Prime 锤头",
+  "en": "Volnus Prime Head",
+  "slug": "volnus_prime_head",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaraPrimeBlueprint",
+  "name": "Gara Prime 蓝图",
+  "en": "Gara Prime Blueprint",
+  "slug": "gara_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaraPrimeHelmetBlueprint",
+  "name": "Gara Prime 头部神经光元 蓝图",
+  "en": "Gara Prime Neuroptics Blueprint",
+  "slug": "gara_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaraPrimeSystemsBlueprint",
+  "name": "Gara Prime 系统 蓝图",
+  "en": "Gara Prime Systems Blueprint",
+  "slug": "gara_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AstillaPrimeBlueprint",
+  "name": "碎裂者 Prime 蓝图",
+  "en": "Astilla Prime Blueprint",
+  "slug": "astilla_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AstillaPrimeReceiver",
+  "name": "碎裂者 Prime 枪机",
+  "en": "Astilla Prime Receiver",
+  "slug": "astilla_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AstillaPrimeBarrel",
+  "name": "碎裂者 Prime 枪管",
+  "en": "Astilla Prime Barrel",
+  "slug": "astilla_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AstillaPrimeStock",
+  "name": "碎裂者 Prime 枪托",
+  "en": "Astilla Prime Stock",
+  "slug": "astilla_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VolnusPrimeBlueprint",
+  "name": "创伤 Prime 蓝图",
+  "en": "Volnus Prime Blueprint",
+  "slug": "volnus_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaraPrimeChassisBlueprint",
+  "name": "Gara Prime 机体 蓝图",
+  "en": "Gara Prime Chassis Blueprint",
+  "slug": "gara_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NidusPrimeBlueprint",
+  "name": "Nidus Prime 蓝图",
+  "en": "Nidus Prime Blueprint",
+  "slug": "nidus_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/StrunPrimeBlueprint",
+  "name": "斯特朗 Prime 蓝图",
+  "en": "Strun Prime Blueprint",
+  "slug": "strun_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/MagnusPrimeBlueprint",
+  "name": "麦格努斯 Prime 蓝图",
+  "en": "Magnus Prime Blueprint",
+  "slug": "magnus_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StrunPrimeReceiver",
+  "name": "斯特朗 Prime 枪机",
+  "en": "Strun Prime Receiver",
+  "slug": "strun_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StrunPrimeBarrel",
+  "name": "斯特朗 Prime 枪管",
+  "en": "Strun Prime Barrel",
+  "slug": "strun_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NidusPrimeSystemsBlueprint",
+  "name": "Nidus Prime 系统 蓝图",
+  "en": "Nidus Prime Systems Blueprint",
+  "slug": "nidus_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/StrunPrimeStock",
+  "name": "斯特朗 Prime 枪托",
+  "en": "Strun Prime Stock",
+  "slug": "strun_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NidusPrimeHelmetBlueprint",
+  "name": "Nidus Prime 头部神经光元 蓝图",
+  "en": "Nidus Prime Neuroptics Blueprint",
+  "slug": "nidus_prime_neuroptics_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/NidusPrimeChassisBlueprint",
+  "name": "Nidus Prime 机体 蓝图",
+  "en": "Nidus Prime Chassis Blueprint",
+  "slug": "nidus_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/MagnusPrimeReceiver",
+  "name": "麦格努斯 Prime 枪机",
+  "en": "Magnus Prime Receiver",
+  "slug": "magnus_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/MagnusPrimeBarrel",
+  "name": "麦格努斯 Prime 枪管",
+  "en": "Magnus Prime Barrel",
+  "slug": "magnus_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ScourgePrimeBlade",
+  "name": "祸根 Prime 刀刃",
+  "en": "Scourge Prime Blade",
+  "slug": "scourge_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HarrowPrimeBlueprint",
+  "name": "Harrow Prime 蓝图",
+  "en": "Harrow Prime Blueprint",
+  "slug": "harrow_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KnellPrimeBarrel",
+  "name": "丧钟 Prime 枪管",
+  "en": "Knell Prime Barrel",
+  "slug": "knell_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HarrowPrimeHelmetBlueprint",
+  "name": "Harrow Prime 头部神经光元 蓝图",
+  "en": "Harrow Prime Neuroptics Blueprint",
+  "slug": "harrow_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ScourgePrimeBarrel",
+  "name": "祸根 Prime 枪管",
+  "en": "Scourge Prime Barrel",
+  "slug": "scourge_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KnellPrimeBlueprint",
+  "name": "丧钟 Prime 蓝图",
+  "en": "Knell Prime Blueprint",
+  "slug": "knell_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HarrowPrimeChassisBlueprint",
+  "name": "Harrow Prime 机体 蓝图",
+  "en": "Harrow Prime Chassis Blueprint",
+  "slug": "harrow_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HarrowPrimeSystemsBlueprint",
+  "name": "Harrow Prime 系统 蓝图",
+  "en": "Harrow Prime Systems Blueprint",
+  "slug": "harrow_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ScourgePrimeHandle",
+  "name": "祸根 Prime 握柄",
+  "en": "Scourge Prime Handle",
+  "slug": "scourge_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KnellPrimeReceiver",
+  "name": "丧钟 Prime 枪机",
+  "en": "Knell Prime Receiver",
+  "slug": "knell_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/ScourgePrimeBlueprint",
+  "name": "祸根 Prime 蓝图",
+  "en": "Scourge Prime Blueprint",
+  "slug": "scourge_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GarudaPrimeChassisBlueprint",
+  "name": "Garuda Prime 机体 蓝图",
+  "en": "Garuda Prime Chassis Blueprint",
+  "slug": "garuda_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorvasPrimeBarrel",
+  "name": "黑鸦 Prime 枪管",
+  "en": "Corvas Prime Barrel",
+  "slug": "corvas_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/CorvasPrimeBlueprint",
+  "name": "黑鸦 Prime 蓝图",
+  "en": "Corvas Prime Blueprint",
+  "slug": "corvas_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NagantakaPrimeReceiver",
+  "name": "噬蛇弩 Prime 枪机",
+  "en": "Nagantaka Prime Receiver",
+  "slug": "nagantaka_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/NagantakaPrimeBlueprint",
+  "name": "噬蛇弩 Prime 蓝图",
+  "en": "Nagantaka Prime Blueprint",
+  "slug": "nagantaka_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorvasPrimeStock",
+  "name": "黑鸦 Prime 枪托",
+  "en": "Corvas Prime Stock",
+  "slug": "corvas_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NagantakaPrimeStock",
+  "name": "噬蛇弩 Prime 枪托",
+  "en": "Nagantaka Prime Stock",
+  "slug": "nagantaka_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GarudaPrimeSystemsBlueprint",
+  "name": "Garuda Prime 系统 蓝图",
+  "en": "Garuda Prime Systems Blueprint",
+  "slug": "garuda_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorvasPrimeReceiver",
+  "name": "黑鸦 Prime 枪机",
+  "en": "Corvas Prime Receiver",
+  "slug": "corvas_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NagantakaPrimeBarrel",
+  "name": "噬蛇弩 Prime 枪管",
+  "en": "Nagantaka Prime Barrel",
+  "slug": "nagantaka_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GarudaPrimeHelmetBlueprint",
+  "name": "Garuda Prime 头部神经光元 蓝图",
+  "en": "Garuda Prime Neuroptics Blueprint",
+  "slug": "garuda_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GarudaPrimeBlueprint",
+  "name": "Garuda Prime 蓝图",
+  "en": "Garuda Prime Blueprint",
+  "slug": "garuda_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/HystrixPrimeBlueprint",
+  "name": "豪猪 Prime 蓝图",
+  "en": "Hystrix Prime Blueprint",
+  "slug": "hystrix_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KhoraPrimeChassisBlueprint",
+  "name": "Khora Prime 机体 蓝图",
+  "en": "Khora Prime Chassis Blueprint",
+  "slug": "khora_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DualKeresPrimeHandle",
+  "name": "凯瑞斯双刀 Prime 握柄",
+  "en": "Dual Keres Prime Handle",
+  "slug": "dual_keres_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KhoraPrimeBlueprint",
+  "name": "Khora Prime 蓝图",
+  "en": "Khora Prime Blueprint",
+  "slug": "khora_prime_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/HystrixPrimeReceiver",
+  "name": "豪猪 Prime 枪机",
+  "en": "Hystrix Prime Receiver",
+  "slug": "hystrix_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/HystrixPrimeBarrel",
+  "name": "豪猪 Prime 枪管",
+  "en": "Hystrix Prime Barrel",
+  "slug": "hystrix_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KhoraPrimeHelmetBlueprint",
+  "name": "Khora Prime 头部神经光元 蓝图",
+  "en": "Khora Prime Neuroptics Blueprint",
+  "slug": "khora_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/DualKeresPrimeBlueprint",
+  "name": "凯瑞斯双刀 Prime 蓝图",
+  "en": "Dual Keres Prime Blueprint",
+  "slug": "dual_keres_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KhoraPrimeSystemsBlueprint",
+  "name": "Khora Prime 系统 蓝图",
+  "en": "Khora Prime Systems Blueprint",
+  "slug": "khora_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DualKeresPrimeBlade",
+  "name": "凯瑞斯双刀 Prime 刀刃",
+  "en": "Dual Keres Prime Blade",
+  "slug": "dual_keres_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TatsuPrimeBlade",
+  "name": "龙辰 Prime 刀刃",
+  "en": "Tatsu Prime Blade",
+  "slug": "tatsu_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RevenantPrimeChassisBlueprint",
+  "name": "Revenant Prime 机体 蓝图",
+  "en": "Revenant Prime Chassis Blueprint",
+  "slug": "revenant_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RevenantPrimeSystemsBlueprint",
+  "name": "Revenant Prime 系统 蓝图",
+  "en": "Revenant Prime Systems Blueprint",
+  "slug": "revenant_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TatsuPrimeBlueprint",
+  "name": "龙辰 Prime 蓝图",
+  "en": "Tatsu Prime Blueprint",
+  "slug": "tatsu_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PhantasmaPrimeBarrel",
+  "name": "幻离子 Prime 枪管",
+  "en": "Phantasma Prime Barrel",
+  "slug": "phantasma_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RevenantPrimeHelmetBlueprint",
+  "name": "Revenant Prime 头部神经光元 蓝图",
+  "en": "Revenant Prime Neuroptics Blueprint",
+  "slug": "revenant_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TatsuPrimeHandle",
+  "name": "龙辰 Prime 握柄",
+  "en": "Tatsu Prime Handle",
+  "slug": "tatsu_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PhantasmaPrimeBlueprint",
+  "name": "幻离子 Prime 蓝图",
+  "en": "Phantasma Prime Blueprint",
+  "slug": "phantasma_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PhantasmaPrimeReceiver",
+  "name": "幻离子 Prime 枪机",
+  "en": "Phantasma Prime Receiver",
+  "slug": "phantasma_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/RevenantPrimeBlueprint",
+  "name": "Revenant Prime 蓝图",
+  "en": "Revenant Prime Blueprint",
+  "slug": "revenant_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PhantasmaPrimeStock",
+  "name": "幻离子 Prime 枪托",
+  "en": "Phantasma Prime Stock",
+  "slug": "phantasma_prime_stock",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BaruukPrimeChassisBlueprint",
+  "name": "Baruuk Prime 机体 蓝图",
+  "en": "Baruuk Prime Chassis Blueprint",
+  "slug": "baruuk_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BaruukPrimeBlueprint",
+  "name": "Baruuk Prime 蓝图",
+  "en": "Baruuk Prime Blueprint",
+  "slug": "baruuk_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BaruukPrimeSystemsBlueprint",
+  "name": "Baruuk Prime 系统 蓝图",
+  "en": "Baruuk Prime Systems Blueprint",
+  "slug": "baruuk_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/BaruukPrimeHelmetBlueprint",
+  "name": "Baruuk Prime 头部神经光元 蓝图",
+  "en": "Baruuk Prime Neuroptics Blueprint",
+  "slug": "baruuk_prime_neuroptics_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CobraCranePrimeGuard",
+  "name": "眼镜蛇 & 鹤 Prime 护手",
+  "en": "Cobra & Crane Prime Guard",
+  "slug": "cobra_and_crane_prime_guard",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfurisPrimeBarrel",
+  "name": "盗贼双枪 Prime 枪管",
+  "en": "Afuris Prime Barrel",
+  "slug": "afuris_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfurisPrimeLink",
+  "name": "盗贼双枪 Prime 连接器",
+  "en": "Afuris Prime Link",
+  "slug": "afuris_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/CobraCranePrimeBlueprint",
+  "name": "眼镜蛇 & 鹤 Prime 蓝图",
+  "en": "Cobra & Crane Prime Blueprint",
+  "slug": "cobra_and_crane_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AfurisPrimeBlueprint",
+  "name": "盗贼双枪 Prime 蓝图",
+  "en": "Afuris Prime Blueprint",
+  "slug": "afuris_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CobraCranePrimeBlade",
+  "name": "眼镜蛇 & 鹤 Prime 刀刃",
+  "en": "Cobra & Crane Prime Blade",
+  "slug": "cobra_and_crane_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CobraCranePrimeHandle",
+  "name": "眼镜蛇 & 鹤 Prime 握柄",
+  "en": "Cobra & Crane Prime Hilt",
+  "slug": "cobra_and_crane_prime_hilt",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfurisPrimeReceiver",
+  "name": "盗贼双枪 Prime 枪机",
+  "en": "Afuris Prime Receiver",
+  "slug": "afuris_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HildrynPrimeBlueprint",
+  "name": "Hildryn Prime 蓝图",
+  "en": "Hildryn Prime Blueprint",
+  "slug": "hildryn_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HildrynPrimeSystemsBlueprint",
+  "name": "Hildryn Prime 系统 蓝图",
+  "en": "Hildryn Prime Systems Blueprint",
+  "slug": "hildryn_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/ShadePrimeSentinelBlueprint",
+  "name": "阴影 Prime 蓝图",
+  "en": "Shade Prime Blueprint",
+  "slug": "shade_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ShadePrimeSystems",
+  "name": "阴影 Prime 系统",
+  "en": "Shade Prime Systems",
+  "slug": "shade_prime_systems",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HildrynPrimeHelmetBlueprint",
+  "name": "Hildryn Prime 头部神经光元 蓝图",
+  "en": "Hildryn Prime Neuroptics Blueprint",
+  "slug": "hildryn_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LarkspurPrimeBarrel",
+  "name": "翠雀 Prime 枪管",
+  "en": "Larkspur Prime Barrel",
+  "slug": "larkspur_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ShadePrimeCerebrum",
+  "name": "阴影 Prime 头部",
+  "en": "Shade Prime Cerebrum",
+  "slug": "shade_prime_cerebrum",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LarkspurPrimeStock",
+  "name": "翠雀 Prime 枪托",
+  "en": "Larkspur Prime Stock",
+  "slug": "larkspur_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/HildrynPrimeChassisBlueprint",
+  "name": "Hildryn Prime 机体 蓝图",
+  "en": "Hildryn Prime Chassis Blueprint",
+  "slug": "hildryn_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/LarkspurPrimeReceiver",
+  "name": "翠雀 Prime 枪机",
+  "en": "Larkspur Prime Receiver",
+  "slug": "larkspur_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ShadePrimeCarapace",
+  "name": "阴影 Prime 外壳",
+  "en": "Shade Prime Carapace",
+  "slug": "shade_prime_carapace",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/LarkspurPrimeBlueprint",
+  "name": "翠雀 Prime 蓝图",
+  "en": "Larkspur Prime Blueprint",
+  "slug": "larkspur_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WispPrimeChassisBlueprint",
+  "name": "Wisp Prime 机体 蓝图",
+  "en": "Wisp Prime Chassis Blueprint",
+  "slug": "wisp_prime_chassis_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/GunsenPrimeBlueprint",
+  "name": "军扇 Prime 蓝图",
+  "en": "Gunsen Prime Blueprint",
+  "slug": "gunsen_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/FulminPrimeBlueprint",
+  "name": "雷霆 Prime 蓝图",
+  "en": "Fulmin Prime Blueprint",
+  "slug": "fulmin_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GunsenPrimeHandle",
+  "name": "军扇 Prime 握柄",
+  "en": "Gunsen Prime Handle",
+  "slug": "gunsen_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/FulminPrimeBarrel",
+  "name": "雷霆 Prime 枪管",
+  "en": "Fulmin Prime Barrel",
+  "slug": "fulmin_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/FulminPrimeStock",
+  "name": "雷霆 Prime 枪托",
+  "en": "Fulmin Prime Stock",
+  "slug": "fulmin_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WispPrimeHelmetBlueprint",
+  "name": "Wisp Prime 头部神经光元 蓝图",
+  "en": "Wisp Prime Neuroptics Blueprint",
+  "slug": "wisp_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/GunsenPrimeBlade",
+  "name": "军扇 Prime 刀刃",
+  "en": "Gunsen Prime Blade",
+  "slug": "gunsen_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WispPrimeSystemsBlueprint",
+  "name": "Wisp Prime 系统 蓝图",
+  "en": "Wisp Prime Systems Blueprint",
+  "slug": "wisp_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/FulminPrimeReceiver",
+  "name": "雷霆 Prime 枪机",
+  "en": "Fulmin Prime Receiver",
+  "slug": "fulmin_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/WispPrimeBlueprint",
+  "name": "Wisp Prime 蓝图",
+  "en": "Wisp Prime Blueprint",
+  "slug": "wisp_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GrendelPrimeBlueprint",
+  "name": "Grendel Prime 蓝图",
+  "en": "Grendel Prime Blueprint",
+  "slug": "grendel_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GrendelPrimeHelmetBlueprint",
+  "name": "Grendel Prime 头部神经光元 蓝图",
+  "en": "Grendel Prime Neuroptics Blueprint",
+  "slug": "grendel_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GrendelPrimeChassisBlueprint",
+  "name": "Grendel Prime 机体 蓝图",
+  "en": "Grendel Prime Chassis Blueprint",
+  "slug": "grendel_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GrendelPrimeSystemsBlueprint",
+  "name": "Grendel Prime 系统 蓝图",
+  "en": "Grendel Prime Systems Blueprint",
+  "slug": "grendel_prime_systems_blueprint",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/MasseterPrimeBlueprint",
+  "name": "咀嚼金杖 Prime 蓝图",
+  "en": "Masseter Prime Blueprint",
+  "slug": "masseter_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/MasseterPrimeBlade",
+  "name": "咀嚼金杖 Prime 刀刃",
+  "en": "Masseter Prime Blade",
+  "slug": "masseter_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/MasseterPrimeHandle",
+  "name": "咀嚼金杖 Prime 握柄",
+  "en": "Masseter Prime Handle",
+  "slug": "masseter_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/ZylokPrimeBlueprint",
+  "name": "席尔火枪 Prime 蓝图",
+  "en": "Zylok Prime Blueprint",
+  "slug": "zylok_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZylokPrimeBarrel",
+  "name": "席尔火枪 Prime 枪管",
+  "en": "Zylok Prime Barrel",
+  "slug": "zylok_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/ZylokPrimeReceiver",
+  "name": "席尔火枪 Prime 枪机",
+  "en": "Zylok Prime Receiver",
+  "slug": "zylok_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaussPrimeBlueprint",
+  "name": "Gauss Prime 蓝图",
+  "en": "Gauss Prime Blueprint",
+  "slug": "gauss_prime_blueprint",
+  "d": 25
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaussPrimeHelmetBlueprint",
+  "name": "Gauss Prime 头部神经光元 蓝图",
+  "en": "Gauss Prime Neuroptics Blueprint",
+  "slug": "gauss_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaussPrimeChassisBlueprint",
+  "name": "Gauss Prime 机体 蓝图",
+  "en": "Gauss Prime Chassis Blueprint",
+  "slug": "gauss_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GaussPrimeSystemsBlueprint",
+  "name": "Gauss Prime 系统 蓝图",
+  "en": "Gauss Prime Systems Blueprint",
+  "slug": "gauss_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkariusPrimeBlueprint",
+  "name": "阿利乌双枪 Prime 蓝图",
+  "en": "Akarius Prime Blueprint",
+  "slug": "akarius_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkariusPrimeBarrel",
+  "name": "阿利乌双枪 Prime 枪管",
+  "en": "Akarius Prime Barrel",
+  "slug": "akarius_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkariusPrimeReceiver",
+  "name": "阿利乌双枪 Prime 枪机",
+  "en": "Akarius Prime Receiver",
+  "slug": "akarius_prime_receiver",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkariusPrimeLink",
+  "name": "阿利乌双枪 Prime 连接器",
+  "en": "Akarius Prime Link",
+  "slug": "akarius_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AcceltraPrimeBlueprint",
+  "name": "迅发电浆炮 Prime 蓝图",
+  "en": "Acceltra Prime Blueprint",
+  "slug": "acceltra_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AcceltraPrimeBarrel",
+  "name": "迅发电浆炮 Prime 枪管",
+  "en": "Acceltra Prime Barrel",
+  "slug": "acceltra_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AcceltraPrimeReceiver",
+  "name": "迅发电浆炮 Prime 枪机",
+  "en": "Acceltra Prime Receiver",
+  "slug": "acceltra_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AcceltraPrimeStock",
+  "name": "迅发电浆炮 Prime 枪托",
+  "en": "Acceltra Prime Stock",
+  "slug": "acceltra_prime_stock",
+  "d": 65
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ProteaPrimeBlueprint",
+  "name": "Protea Prime 蓝图",
+  "en": "Protea Prime Blueprint",
+  "slug": "protea_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ProteaPrimeHelmetBlueprint",
+  "name": "Protea Prime 头部神经光元 蓝图",
+  "en": "Protea Prime Neuroptics Blueprint",
+  "slug": "protea_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ProteaPrimeChassisBlueprint",
+  "name": "Protea Prime 机体 蓝图",
+  "en": "Protea Prime Chassis Blueprint",
+  "slug": "protea_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/ProteaPrimeSystemsBlueprint",
+  "name": "Protea Prime 系统 蓝图",
+  "en": "Protea Prime Systems Blueprint",
+  "slug": "protea_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VeloxPrimeBlueprint",
+  "name": "逐电 Prime 蓝图",
+  "en": "Velox Prime Blueprint",
+  "slug": "velox_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VeloxPrimeBarrel",
+  "name": "逐电 Prime 枪管",
+  "en": "Velox Prime Barrel",
+  "slug": "velox_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VeloxPrimeReceiver",
+  "name": "逐电 Prime 枪机",
+  "en": "Velox Prime Receiver",
+  "slug": "velox_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/OkinaPrimeBlueprint",
+  "name": "翁 Prime 蓝图",
+  "en": "Okina Prime Blueprint",
+  "slug": "okina_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/OkinaPrimeHandle",
+  "name": "翁 Prime 握柄",
+  "en": "Okina Prime Handle",
+  "slug": "okina_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/OkinaPrimeBlade",
+  "name": "翁 Prime 刀刃",
+  "en": "Okina Prime Blade",
+  "slug": "okina_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AkmagnusPrimeBlueprint",
+  "name": "麦格努斯双枪 Prime 蓝图",
+  "en": "Akmagnus Prime Blueprint",
+  "slug": "akmagnus_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AkmagnusPrimeLink",
+  "name": "麦格努斯双枪 Prime 连接器",
+  "en": "Akmagnus Prime Link",
+  "slug": "akmagnus_prime_link",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SevagothPrimeBlueprint",
+  "name": "Sevagoth Prime 蓝图",
+  "en": "Sevagoth Prime Blueprint",
+  "slug": "sevagoth_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SevagothPrimeHelmetBlueprint",
+  "name": "Sevagoth Prime 头部神经光元 蓝图",
+  "en": "Sevagoth Prime Neuroptics Blueprint",
+  "slug": "sevagoth_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SevagothPrimeChassisBlueprint",
+  "name": "Sevagoth Prime 机体 蓝图",
+  "en": "Sevagoth Prime Chassis Blueprint",
+  "slug": "sevagoth_prime_chassis_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/SevagothPrimeSystemsBlueprint",
+  "name": "Sevagoth Prime 系统 蓝图",
+  "en": "Sevagoth Prime Systems Blueprint",
+  "slug": "sevagoth_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/EpitaphPrimeBlueprint",
+  "name": "葬铭 Prime 蓝图",
+  "en": "Epitaph Prime Blueprint",
+  "slug": "epitaph_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeBarrel",
+  "name": "葬铭 Prime 枪管",
+  "en": "Epitaph Prime Barrel",
+  "slug": "epitaph_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeReceiver",
+  "name": "葬铭 Prime 枪机",
+  "en": "Epitaph Prime Receiver",
+  "slug": "epitaph_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/SentinelRecipes/NautilusPrimeSentinelBlueprint",
+  "name": "鹦鹉螺 Prime 蓝图",
+  "en": "Nautilus Prime Blueprint",
+  "slug": "nautilus_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NautilusPrimeCerebrum",
+  "name": "鹦鹉螺 Prime 头部",
+  "en": "Nautilus Prime Cerebrum",
+  "slug": "nautilus_prime_cerebrum",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NautilusPrimeCarapace",
+  "name": "鹦鹉螺 Prime 外壳",
+  "en": "Nautilus Prime Carapace",
+  "slug": "nautilus_prime_carapace",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/NautilusPrimeSystems",
+  "name": "鹦鹉螺 Prime 系统",
+  "en": "Nautilus Prime Systems",
+  "slug": "nautilus_prime_systems",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/XakuPrimeBlueprint",
+  "name": "Xaku Prime 蓝图",
+  "en": "Xaku Prime Blueprint",
+  "slug": "xaku_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/XakuPrimeHelmetBlueprint",
+  "name": "Xaku Prime 头部神经光元 蓝图",
+  "en": "Xaku Prime Neuroptics Blueprint",
+  "slug": "xaku_prime_neuroptics_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/XakuPrimeChassisBlueprint",
+  "name": "Xaku Prime 机体 蓝图",
+  "en": "Xaku Prime Chassis Blueprint",
+  "slug": "xaku_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/XakuPrimeSystemsBlueprint",
+  "name": "Xaku Prime 系统 蓝图",
+  "en": "Xaku Prime Systems Blueprint",
+  "slug": "xaku_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/TrumnaPrimeBlueprint",
+  "name": "灭杀者 Prime 蓝图",
+  "en": "Trumna Prime Blueprint",
+  "slug": "trumna_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TrumnaPrimeBarrel",
+  "name": "灭杀者 Prime 枪管",
+  "en": "Trumna Prime Barrel",
+  "slug": "trumna_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TrumnaPrimeReceiver",
+  "name": "灭杀者 Prime 枪机",
+  "en": "Trumna Prime Receiver",
+  "slug": "trumna_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/TrumnaPrimeStock",
+  "name": "灭杀者 Prime 枪托",
+  "en": "Trumna Prime Stock",
+  "slug": "trumna_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/QuassusPrimeBlueprint",
+  "name": "威震武扇 Prime 蓝图",
+  "en": "Quassus Prime Blueprint",
+  "slug": "quassus_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/QuassusPrimeHandle",
+  "name": "威震武扇 Prime 握柄",
+  "en": "Quassus Prime Handle",
+  "slug": "quassus_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/QuassusPrimeBlade",
+  "name": "威震武扇 Prime 刀刃",
+  "en": "Quassus Prime Blade",
+  "slug": "quassus_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/CedoPrimeBlueprint",
+  "name": "塞多 Prime 蓝图",
+  "en": "Cedo Prime Blueprint",
+  "slug": "cedo_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CedoPrimeReceiver",
+  "name": "塞多 Prime 枪机",
+  "en": "Cedo Prime Receiver",
+  "slug": "cedo_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CedoPrimeBarrel",
+  "name": "塞多 Prime 枪管",
+  "en": "Cedo Prime Barrel",
+  "slug": "cedo_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CedoPrimeStock",
+  "name": "塞多 Prime 枪托",
+  "en": "Cedo Prime Stock",
+  "slug": "cedo_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/DualZorenPrimeBlueprint",
+  "name": "佐伦双斧 Prime 蓝图",
+  "en": "Dual Zoren Prime Blueprint",
+  "slug": "dual_zoren_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DualZorenPrimeHandle",
+  "name": "佐伦双斧 Prime 握柄",
+  "en": "Dual Zoren Prime Handle",
+  "slug": "dual_zoren_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/DualZorenPrimeBlade",
+  "name": "佐伦双斧 Prime 刀刃",
+  "en": "Dual Zoren Prime Blade",
+  "slug": "dual_zoren_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LavosPrimeBlueprint",
+  "name": "Lavos Prime 蓝图",
+  "en": "Lavos Prime Blueprint",
+  "slug": "lavos_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LavosPrimeHelmetBlueprint",
+  "name": "Lavos Prime 头部神经光元 蓝图",
+  "en": "Lavos Prime Neuroptics Blueprint",
+  "slug": "lavos_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LavosPrimeChassisBlueprint",
+  "name": "Lavos Prime 机体 蓝图",
+  "en": "Lavos Prime Chassis Blueprint",
+  "slug": "lavos_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/LavosPrimeSystemsBlueprint",
+  "name": "Lavos Prime 系统 蓝图",
+  "en": "Lavos Prime Systems Blueprint",
+  "slug": "lavos_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/YareliPrimeBlueprint",
+  "name": "Yareli Prime 蓝图",
+  "en": "Yareli Prime Blueprint",
+  "slug": "yareli_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/YareliPrimeHelmetBlueprint",
+  "name": "Yareli Prime 头部神经光元 蓝图",
+  "en": "Yareli Prime Neuroptics Blueprint",
+  "slug": "yareli_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/YareliPrimeChassisBlueprint",
+  "name": "Yareli Prime 机体 蓝图",
+  "en": "Yareli Prime Chassis Blueprint",
+  "slug": "yareli_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/YareliPrimeSystemsBlueprint",
+  "name": "Yareli Prime 系统 蓝图",
+  "en": "Yareli Prime Systems Blueprint",
+  "slug": "yareli_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeDaikyuBlueprint",
+  "name": "大久和弓 Prime 蓝图",
+  "en": "Daikyu Prime Blueprint",
+  "slug": "daikyu_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDaikyuLowerLimb",
+  "name": "大久和弓 Prime 下弓臂",
+  "en": "Daikyu Prime Lower Limb",
+  "slug": "daikyu_prime_lower_limb",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDaikyuUpperLimb",
+  "name": "大久和弓 Prime 上弓臂",
+  "en": "Daikyu Prime Upper Limb",
+  "slug": "daikyu_prime_upper_limb",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDaikyuGrip",
+  "name": "大久和弓 Prime 弓身",
+  "en": "Daikyu Prime Grip",
+  "slug": "daikyu_prime_grip",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeDaikyuString",
+  "name": "大久和弓 Prime 弓弦",
+  "en": "Daikyu Prime String",
+  "slug": "daikyu_prime_string",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KompressaPrimeBlueprint",
+  "name": "卡帕压力枪 Prime 蓝图",
+  "en": "Kompressa Prime Blueprint",
+  "slug": "kompressa_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KompressaPrimeBarrel",
+  "name": "卡帕压力枪 Prime 枪管",
+  "en": "Kompressa Prime Barrel",
+  "slug": "kompressa_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KompressaPrimeReceiver",
+  "name": "卡帕压力枪 Prime 枪机",
+  "en": "Kompressa Prime Receiver",
+  "slug": "kompressa_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CalibanPrimeBlueprint",
+  "name": "Caliban Prime 蓝图",
+  "en": "Caliban Prime Blueprint",
+  "slug": "caliban_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CalibanPrimeHelmetBlueprint",
+  "name": "Caliban Prime 头部神经光元 蓝图",
+  "en": "Caliban Prime Neuroptics Blueprint",
+  "slug": "caliban_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CalibanPrimeChassisBlueprint",
+  "name": "Caliban Prime 机体 蓝图",
+  "en": "Caliban Prime Chassis Blueprint",
+  "slug": "caliban_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CalibanPrimeSystemsBlueprint",
+  "name": "Caliban Prime 系统 蓝图",
+  "en": "Caliban Prime Systems Blueprint",
+  "slug": "caliban_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PrimeLightningGunBlueprint",
+  "name": "瓦德雅 Prime 蓝图",
+  "en": "Vadarya Prime Blueprint",
+  "slug": "vadarya_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeLightningGunBarrel",
+  "name": "瓦德雅 Prime 枪管",
+  "en": "Vadarya Prime Barrel",
+  "slug": "vadarya_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeLightningGunReceiver",
+  "name": "瓦德雅 Prime 枪机",
+  "en": "Vadarya Prime Receiver",
+  "slug": "vadarya_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeLightningGunStock",
+  "name": "瓦德雅 Prime 枪托",
+  "en": "Vadarya Prime Stock",
+  "slug": "vadarya_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VentoPrimeBlueprint",
+  "name": "脉纹 Prime 蓝图",
+  "en": "Venato Prime Blueprint",
+  "slug": "venato_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VentoPrimeBlade",
+  "name": "脉纹 Prime 刀刃",
+  "en": "Venato Prime Blade",
+  "slug": "venato_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VentoPrimeHandle",
+  "name": "脉纹 Prime 握柄",
+  "en": "Venato Prime Handle",
+  "slug": "venato_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GyrePrimeBlueprint",
+  "name": "Gyre Prime 蓝图",
+  "en": "Gyre Prime Blueprint",
+  "slug": "gyre_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GyrePrimeHelmetBlueprint",
+  "name": "Gyre Prime 头部神经光元 蓝图",
+  "en": "Gyre Prime Neuroptics Blueprint",
+  "slug": "gyre_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GyrePrimeChassisBlueprint",
+  "name": "Gyre Prime 机体 蓝图",
+  "en": "Gyre Prime Chassis Blueprint",
+  "slug": "gyre_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/GyrePrimeSystemsBlueprint",
+  "name": "Gyre Prime 系统 蓝图",
+  "en": "Gyre Prime Systems Blueprint",
+  "slug": "gyre_prime_systems_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AlternoxPrimeBlueprint",
+  "name": "电幻步枪 Prime 蓝图",
+  "en": "Alternox Prime Blueprint",
+  "slug": "alternox_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AlternoxPrimeBarrel",
+  "name": "电幻步枪 Prime 枪管",
+  "en": "Alternox Prime Barrel",
+  "slug": "alternox_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AlternoxPrimeReceiver",
+  "name": "电幻步枪 Prime 枪机",
+  "en": "Alternox Prime Receiver",
+  "slug": "alternox_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AlternoxPrimeStock",
+  "name": "电幻步枪 Prime 枪托",
+  "en": "Alternox Prime Stock",
+  "slug": "alternox_prime_stock",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/KestrelPrimeBlueprint",
+  "name": "红隼 Prime 蓝图",
+  "en": "Kestrel Prime Blueprint",
+  "slug": "kestrel_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KestrelPrimeGrip",
+  "name": "红隼 Prime 握把",
+  "en": "Kestrel Prime Grip",
+  "slug": "kestrel_prime_grip",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/KestrelPrimeBlade",
+  "name": "红隼 Prime 刀刃",
+  "en": "Kestrel Prime Blade",
+  "slug": "kestrel_prime_blade",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VorunaPrimeBlueprint",
+  "name": "Voruna Prime 蓝图",
+  "en": "Voruna Prime Blueprint",
+  "slug": "voruna_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VorunaPrimeHelmetBlueprint",
+  "name": "Voruna Prime 头部神经光元 蓝图",
+  "en": "Voruna Prime Neuroptics Blueprint",
+  "slug": "voruna_prime_neuroptics_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VorunaPrimeChassisBlueprint",
+  "name": "Voruna Prime 机体 蓝图",
+  "en": "Voruna Prime Chassis Blueprint",
+  "slug": "voruna_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/VorunaPrimeSystemsBlueprint",
+  "name": "Voruna Prime 系统 蓝图",
+  "en": "Voruna Prime Systems Blueprint",
+  "slug": "voruna_prime_systems_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/PerigalePrimeBlueprint",
+  "name": "月面狂风 Prime 蓝图",
+  "en": "Perigale Prime Blueprint",
+  "slug": "perigale_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PerigalePrimeBarrel",
+  "name": "月面狂风 Prime 枪管",
+  "en": "Perigale Prime Barrel",
+  "slug": "perigale_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PerigalePrimeReceiver",
+  "name": "月面狂风 Prime 枪机",
+  "en": "Perigale Prime Receiver",
+  "slug": "perigale_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/PerigalePrimeStock",
+  "name": "月面狂风 Prime 枪托",
+  "en": "Perigale Prime Stock",
+  "slug": "perigale_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SarofangPrimeBlueprint",
+  "name": "沙罗之牙 Prime 蓝图",
+  "en": "Sarofang Prime Blueprint",
+  "slug": "sarofang_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SarofangPrimeBlade",
+  "name": "沙罗之牙 Prime 刀刃",
+  "en": "Sarofang Prime Blade",
+  "slug": "sarofang_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SarofangPrimeHandle",
+  "name": "沙罗之牙 Prime 握柄",
+  "en": "Sarofang Prime Handle",
+  "slug": "sarofang_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/StyanaxPrimeBlueprint",
+  "name": "Styanax Prime 蓝图",
+  "en": "Styanax Prime Blueprint",
+  "slug": "styanax_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/StyanaxPrimeHelmetBlueprint",
+  "name": "Styanax Prime 头部神经光元 蓝图",
+  "en": "Styanax Prime Neuroptics Blueprint",
+  "slug": "styanax_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/StyanaxPrimeChassisBlueprint",
+  "name": "Styanax Prime 机体 蓝图",
+  "en": "Styanax Prime Chassis Blueprint",
+  "slug": "styanax_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/StyanaxPrimeSystemsBlueprint",
+  "name": "Styanax Prime 系统 蓝图",
+  "en": "Styanax Prime Systems Blueprint",
+  "slug": "styanax_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AfentisPrimeBlueprint",
+  "name": "圣英 Prime 蓝图",
+  "en": "Afentis Prime Blueprint",
+  "slug": "afentis_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfentisPrimeBarrel",
+  "name": "圣英 Prime 枪管",
+  "en": "Afentis Prime Barrel",
+  "slug": "afentis_prime_barrel",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfentisPrimeBlade",
+  "name": "圣英 Prime 刀刃",
+  "en": "Afentis Prime Blade",
+  "slug": "afentis_prime_blade",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AfentisPrimeHandle",
+  "name": "圣英 Prime 握柄",
+  "en": "Afentis Prime Handle",
+  "slug": "afentis_prime_handle",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/AthodaiPrimeBlueprint",
+  "name": "阿索代 Prime 蓝图",
+  "en": "Athodai Prime Blueprint",
+  "slug": "athodai_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AthodaiPrimeBarrel",
+  "name": "阿索代 Prime 枪管",
+  "en": "Athodai Prime Barrel",
+  "slug": "athodai_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/AthodaiPrimeReceiver",
+  "name": "阿索代 Prime 枪机",
+  "en": "Athodai Prime Receiver",
+  "slug": "athodai_prime_receiver",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CitrinePrimeBlueprint",
+  "name": "Citrine Prime 蓝图",
+  "en": "Citrine Prime Blueprint",
+  "slug": "citrine_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CitrinePrimeHelmetBlueprint",
+  "name": "Citrine Prime 头部神经光元 蓝图",
+  "en": "Citrine Prime Neuroptics Blueprint",
+  "slug": "citrine_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CitrinePrimeChassisBlueprint",
+  "name": "Citrine Prime 机体 蓝图",
+  "en": "Citrine Prime Chassis Blueprint",
+  "slug": "citrine_prime_chassis_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/CitrinePrimeSystemsBlueprint",
+  "name": "Citrine Prime 系统 蓝图",
+  "en": "Citrine Prime Systems Blueprint",
+  "slug": "citrine_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/SteflosPrimeBlueprint",
+  "name": "石晶之花 Prime 蓝图",
+  "en": "Steflos Prime Blueprint",
+  "slug": "steflos_prime_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SteflosPrimeReceiver",
+  "name": "石晶之花 Prime 枪机",
+  "en": "Steflos Prime Receiver",
+  "slug": "steflos_prime_receiver",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SteflosPrimeBarrel",
+  "name": "石晶之花 Prime 枪管",
+  "en": "Steflos Prime Barrel",
+  "slug": "steflos_prime_barrel",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/SteflosPrimeStock",
+  "name": "石晶之花 Prime 枪托",
+  "en": "Steflos Prime Stock",
+  "slug": "steflos_prime_stock",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/CorufellPrimeBlueprint",
+  "name": "闪劫 Prime 蓝图",
+  "en": "Corufell Prime Blueprint",
+  "slug": "corufell_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorufellPrimeBarrel",
+  "name": "闪劫 Prime 枪托",
+  "en": "Corufell Prime Stock",
+  "slug": "corufell_prime_stock",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorufellPrimeHandle",
+  "name": "闪劫 Prime 握柄",
+  "en": "Corufell Prime Handle",
+  "slug": "corufell_prime_handle",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/CorufellPrimeReceiver",
+  "name": "闪劫 Prime 枪机",
+  "en": "Corufell Prime Receiver",
+  "slug": "corufell_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeBlueprint",
+  "name": "Kullervo Prime 蓝图",
+  "en": "Kullervo Prime Blueprint",
+  "slug": "kullervo_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeHelmetBlueprint",
+  "name": "Kullervo Prime 头部神经光元 蓝图",
+  "en": "Kullervo Prime Neuroptics Blueprint",
+  "slug": "kullervo_prime_neuroptics_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeChassisBlueprint",
+  "name": "Kullervo Prime 机体 蓝图",
+  "en": "Kullervo Prime Chassis Blueprint",
+  "slug": "kullervo_prime_chassis_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/WarframeRecipes/KullervoPrimeSystemsBlueprint",
+  "name": "Kullervo Prime 系统 蓝图",
+  "en": "Kullervo Prime Systems Blueprint",
+  "slug": "kullervo_prime_systems_blueprint",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/VitricaPrimeBlueprint",
+  "name": "金璃剑 Prime 蓝图",
+  "en": "Vitrica Prime Blueprint",
+  "slug": "vitrica_prime_blueprint",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeBlade",
+  "name": "金璃剑 Prime 刀刃",
+  "en": "Vitrica Prime Blade",
+  "slug": "vitrica_prime_blade",
+  "d": 45
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/VitricaPrimeHandle",
+  "name": "金璃剑 Prime 握柄",
+  "en": "Vitrica Prime Handle",
+  "slug": "vitrica_prime_handle",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/RautaPrimeBlueprint",
+  "name": "锐铁 Prime 蓝图",
+  "en": "Rauta Prime Blueprint",
+  "slug": "rauta_prime_blueprint",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeReceiver",
+  "name": "锐铁 Prime 枪机",
+  "en": "Rauta Prime Receiver",
+  "slug": "rauta_prime_receiver",
+  "d": 100
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeBarrel",
+  "name": "锐铁 Prime 枪管",
+  "en": "Rauta Prime Barrel",
+  "slug": "rauta_prime_barrel",
+  "d": 15
+ },
+ {
+  "key": "/Lotus/Types/Recipes/Weapons/WeaponParts/RautaPrimeStock",
+  "name": "锐铁 Prime 枪托",
+  "en": "Rauta Prime Stock",
+  "slug": "rauta_prime_stock",
+  "d": 45
+ }
+]

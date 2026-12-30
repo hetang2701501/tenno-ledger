@@ -1,0 +1,613 @@
+{
+  "displayName": "TennoDemo",
+  "masteryRank": 8,
+  "fetchedAt": "2026-12-23T06:00:00.000Z",
+  "stale": false,
+  "xpInfo": [
+    {
+      "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Volt/Volt",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Rhino/Rhino",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Braton",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Karak",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrime",
+      "xp": 700000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrime",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/IgnisWraith",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Tigris",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/Lato",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Skana",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Amphis",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Paracesis",
+      "xp": 800000
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/Sentinel/Carrier",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Types/Pets/Kubrow/Kubrow",
+      "xp": 900000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Archwing/ArchGun/Imperator",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Ash/AshPrime",
+      "xp": 120000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime",
+      "xp": 640000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime",
+      "xp": 30000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Nova/NovaPrime",
+      "xp": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/KuvaBramma",
+      "xp": 500000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonVandal",
+      "xp": 449000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/PrismaGrakata",
+      "xp": 445000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VaykorHek",
+      "xp": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/MaraDetron",
+      "xp": 1000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/TenetCycron",
+      "xp": 200000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrime",
+      "xp": 200000
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/Sweeper",
+      "xp": 100000
+    },
+    {
+      "uniqueName": "/Lotus/Types/Pets/Kavat/SmeetaKavat",
+      "xp": 500000
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Archwing/Itzal",
+      "xp": 450000
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Archwing/ArchMelee/Veritux",
+      "xp": 250000
+    }
+  ],
+  "items": [
+    {
+      "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur",
+      "name": "Excalibur",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra",
+      "name": "Excalibur Umbra",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Volt/Volt",
+      "name": "Volt",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Rhino/Rhino",
+      "name": "Rhino",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime",
+      "name": "Saryn Prime",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Braton",
+      "name": "Braton",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Karak",
+      "name": "Karak",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrime",
+      "name": "Braton Prime",
+      "category": "Primary",
+      "xp": 700000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 1
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrime",
+      "name": "Soma Prime",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/IgnisWraith",
+      "name": "Ignis Wraith",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Tigris",
+      "name": "Tigris",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/Lato",
+      "name": "Lato",
+      "category": "Secondary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
+      "name": "Lato Vandal",
+      "category": "Secondary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Skana",
+      "name": "Skana",
+      "category": "Melee",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Amphis",
+      "name": "Amphis",
+      "category": "Melee",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Paracesis",
+      "name": "Paracesis",
+      "category": "Melee",
+      "xp": 800000,
+      "rank": 40,
+      "cap": 40,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/Sentinel/Carrier",
+      "name": "Carrier",
+      "category": "Sentinel",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Types/Pets/Kubrow/Kubrow",
+      "name": "Kubrow",
+      "category": "Pets",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Archwing/ArchGun/Imperator",
+      "name": "Imperator",
+      "category": "Arch-Gun",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Ash/AshPrime",
+      "name": "Ash Prime",
+      "category": "Warframe",
+      "xp": 120000,
+      "rank": 10,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 780000,
+      "xpToNextRank": 1000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime",
+      "name": "Wisp Prime",
+      "category": "Warframe",
+      "xp": 640000,
+      "rank": 25,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 260000,
+      "xpToNextRank": 36000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime",
+      "name": "Frost Prime",
+      "category": "Warframe",
+      "xp": 30000,
+      "rank": 5,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 870000,
+      "xpToNextRank": 6000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Nova/NovaPrime",
+      "name": "Nova Prime",
+      "category": "Warframe",
+      "xp": 0,
+      "rank": 0,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 900000,
+      "xpToNextRank": 1000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/KuvaBramma",
+      "name": "Kuva Bramma",
+      "category": "Primary",
+      "xp": 500000,
+      "rank": 31,
+      "cap": 40,
+      "maxed": false,
+      "xpToMax": 300000,
+      "xpToNextRank": 12000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonVandal",
+      "name": "Braton Vandal",
+      "category": "Primary",
+      "xp": 449000,
+      "rank": 29,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 1000,
+      "xpToNextRank": 1000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/PrismaGrakata",
+      "name": "Prisma Grakata",
+      "category": "Primary",
+      "xp": 445000,
+      "rank": 29,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 5000,
+      "xpToNextRank": 5000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VaykorHek",
+      "name": "Vaykor Hek",
+      "category": "Primary",
+      "xp": 0,
+      "rank": 0,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 450000,
+      "xpToNextRank": 500,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/MaraDetron",
+      "name": "Mara Detron",
+      "category": "Secondary",
+      "xp": 1000,
+      "rank": 1,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 449000,
+      "xpToNextRank": 1000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/TenetCycron",
+      "name": "Tenet Cycron",
+      "category": "Secondary",
+      "xp": 200000,
+      "rank": 20,
+      "cap": 40,
+      "maxed": false,
+      "xpToMax": 600000,
+      "xpToNextRank": 20500,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrime",
+      "name": "Venka Prime",
+      "category": "Melee",
+      "xp": 200000,
+      "rank": 20,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 250000,
+      "xpToNextRank": 20500,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/Sweeper",
+      "name": "Sweeper",
+      "category": "Sentinel Weapon",
+      "xp": 100000,
+      "rank": 14,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 350000,
+      "xpToNextRank": 12500,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Types/Pets/Kavat/SmeetaKavat",
+      "name": "Smeeta Kavat",
+      "category": "Pets",
+      "xp": 500000,
+      "rank": 22,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 400000,
+      "xpToNextRank": 29000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Powersuits/Archwing/Itzal",
+      "name": "Itzal",
+      "category": "Archwing",
+      "xp": 450000,
+      "rank": 21,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 450000,
+      "xpToNextRank": 34000,
+      "formaHint": 0
+    },
+    {
+      "uniqueName": "/Lotus/Weapons/Archwing/ArchMelee/Veritux",
+      "name": "Veritux",
+      "category": "Arch-Melee",
+      "xp": 250000,
+      "rank": 22,
+      "cap": 30,
+      "maxed": false,
+      "xpToMax": 200000,
+      "xpToNextRank": 14500,
+      "formaHint": 0
+    }
+  ],
+  "mains": {
+    "warframe": {
+      "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime",
+      "name": "Saryn Prime",
+      "category": "Warframe",
+      "xp": 900000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0,
+      "equipTime": 7200000
+    },
+    "primary": {
+      "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrime",
+      "name": "Soma Prime",
+      "category": "Primary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0,
+      "equipTime": 3600000
+    },
+    "secondary": {
+      "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal",
+      "name": "Lato Vandal",
+      "category": "Secondary",
+      "xp": 450000,
+      "rank": 30,
+      "cap": 30,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0,
+      "equipTime": 1800000
+    },
+    "melee": {
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Paracesis",
+      "name": "Paracesis",
+      "category": "Melee",
+      "xp": 800000,
+      "rank": 40,
+      "cap": 40,
+      "maxed": true,
+      "xpToMax": 0,
+      "xpToNextRank": 0,
+      "formaHint": 0,
+      "equipTime": 2400000
+    }
+  },
+  "totals": {
+    "totalXp": 16185000,
+    "maxedCount": 19,
+    "unmasteredOwnedCount": 15
+  }
+}

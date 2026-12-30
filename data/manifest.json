@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "version": "99c2a577965a3145",
+  "generator": "tools/fetch-data.mjs",
+  "generatedAt": "2026-12-23T08:24:20.284Z",
+  "degraded": false,
+  "sources": [
+    {
+      "id": "items",
+      "kind": "npm-tarball",
+      "package": "@wfcd/items",
+      "version": "1.1276.74",
+      "url": "https://cdn.npmmirror.com/packages/%40wfcd/items/1.1276.74/items-1.1276.74.tgz",
+      "sha256": "ec81e606c845366bf542c2d6ba30511da1fe215e237f9b21a2c2710aa171912f",
+      "bytes": 11069769,
+      "fetchedAt": "2026-12-23T08:13:42.310Z"
+    },
+    {
+      "id": "pep",
+      "kind": "npm-tarball",
+      "package": "warframe-public-export-plus",
+      "version": "0.6.15",
+      "url": "https://registry.npmjs.org/warframe-public-export-plus/-/warframe-public-export-plus-0.6.15.tgz",
+      "sha256": "828d7f7375c14c8daae86fd638e9201a710c419ab55a19797df2459d512bea3b",
+      "bytes": 14504967,
+      "fetchedAt": "2026-12-23T08:13:54.654Z"
+    },
+    {
+      "id": "droptables",
+      "kind": "http-html",
+      "url": "https://www.warframe.com/droptables",
+      "finalUrl": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/uploads/cms/hnfvc0o3jnfvc873njb03enrf56.html",
+      "sha256": "2573a0692ff6aea9d800653e4889bf352c11c974c83e6d64948c65711a5f33cb",
+      "bytes": 4665812,
+      "fetchedAt": "2026-12-23T08:13:57.726Z",
+      "lastUpdate": "16 December, 2026"
+    }
+  ],
+  "versions": {
+    "items": {
+      "pkg": "@wfcd/items",
+      "version": "1.1276.74"
+    },
+    "pep": {
+      "pkg": "warframe-public-export-plus",
+      "version": "0.6.15"
+    },
+    "droptablesLastUpdate": "16 December, 2026"
+  },
+  "counts": {
+    "items": 3129,
+    "masterableItems": 816,
+    "cap40Items": 52,
+    "relics": 841,
+    "activeRelics": 58,
+    "vaultedRelics": 783,
+    "drops": 9406,
+    "relicDropRows": 4489,
+    "itemDropRows": 4917,
+    "sources": 1965,
+    "masteryRows": 37,
+    "nodes": 366
+  },
+  "bytes": {
+    "items": 1929644,
+    "relics": 3004992,
+    "drops": 3203166,
+    "sources": 555940,
+    "mastery": 3684,
+    "nodes": 170279
+  },
+  "files": {
+    "items.json": {
+      "bytes": 1929644,
+      "sha256": "36847bd813dd69d5e5e66b4e3574455009d812bec6a91c5906a4e87b1b432f6f"
+    },
+    "relics.json": {
+      "bytes": 3004992,
+      "sha256": "24589bb50760e8b1f00325307d55ecf147cb1bc032ce681b16c9f9837ac2a2ef"
+    },
+    "drops.json": {
+      "bytes": 3203166,
+      "sha256": "9b9ad6d3869033c4a3fd1f0669b88d11f9c56e49ea07dc3d880e0dfac28f5f59"
+    },
+    "sources.json": {
+      "bytes": 555940,
+      "sha256": "26f4b87a54415257ab3f87879cdea3193d3a4ebcafb91cab5cd5af937fe74cc6"
+    },
+    "mastery.json": {
+      "bytes": 3684,
+      "sha256": "40d943a40c8019f053034a1b2a1e17b266ba0ca768ee73718be0a080622f7c45"
+    },
+    "nodes.json": {
+      "bytes": 170279,
+      "sha256": "e42846c4bd45861868d19317fb23273b8a4e117db9ff82a76d77ae80a223e74a"
+    }
+  },
+  "coverage": {
+    "sourceClassified": 1965,
+    "sourceUnclassified": 1164,
+    "masterableTotal": 816,
+    "masterableClassified": 702,
+    "sourceKindCounts": {
+      "credits": 181,
+      "plat": 213,
+      "trade": 979,
+      "relic": 14,
+      "lich": 42,
+      "sister": 31,
+      "coda": 13,
+      "baro": 0,
+      "dojo": 161,
+      "quest": 0,
+      "boss": 171,
+      "arbitration": 1,
+      "syndicate": 60,
+      "event": 99
+    },
+    "sourceOverrides": 0,
+    "dropRowsSkippedUnresolvedName": 6879,
+    "dropRowsSkippedAmbiguousName": 8739,
+    "dropRowsSkippedNotEmitted": 10108,
+    "namesFromDropTables": 1606,
+    "namesSynthesizedFromParent": 1003,
+    "nodesSupplementedFromWfcd": 12,
+    "relicRewardsUnresolved": 1,
+    "relicRewardsAmbiguous": 1,
+    "relicChanceMismatchVsWfcd": 1,
+    "relicVaultedMismatchVsWfcd": 56,
+    "relicVaultedMismatchVsDe": 22,
+    "relicUnknownEra": 0,
+    "unresolvedComponentNames": 6,
+    "componentFallbacks": {
+      "de-recipe": 470
+    }
+  },
+  "samples": {
+    "cap40": [
+      "Tenet Arca Plasmor",
+      "Tenet Ferrox",
+      "Tenet Flux Rifle",
+      "Tenet Glaxion",
+      "Tenet Quanta",
+      "Tenet Tetra",
+      "Tenet Cycron",
+      "Tenet Detron"
+    ]
+  },
+  "masterySource": {
+    "primary": "https://warframe.fandom.com/wiki/Mastery_Rank",
+    "crossCheck": [
+      "https://namu.wiki/w/Warframe/%EB%A7%88%EC%8A%A4%ED%84%B0%EB%A6%AC%20%EB%9E%AD%ED%81%AC",
+      "https://wikiwiki.jp/warframe/%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%AA%E3%83%BC%E3%83%A9%E3%83%B3%E3%82%AF"
+    ],
+    "formula": "totalXp(rank<=30) = 2500 * rank^2 ; totalXp(legendary n) = 2250000 + 147500 * n",
+    "maxRank": 36,
+    "verified": "manual-cross-check-2026-12"
+  },
+  "notes": [
+    "items.category 已归一为 shared/formulas.mjs 认得的词表（Warframe/Archwing/Sentinel/Pets…），原始值在 sourceCategory。",
+    "items.xpK 为显式亲和系数（1000/500），优先于 category 推断。",
+    "relics.rewards[].chances 顺序 = [Intact, Exceptional, Flawless, Radiant]。",
+    "vaulted = 当前官方掉落表里该遗物没有任何活跃来源（可由 drops 复算）。"
+  ]
+}

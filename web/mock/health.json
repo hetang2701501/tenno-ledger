@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "profile": { "cachedAt": null, "stale": false },
+  "data": { "items": "mock-0.1", "relics": "mock-0.1", "sources": "mock-0.1", "mastery": "mock-0.1" },
+  "features": { "eelog": false, "memory": false }
+}

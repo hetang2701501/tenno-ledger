@@ -1,0 +1,12 @@
+{
+  "_comment": "合成数据（synthetic）：warframe.market v2 /orders/item/<url_name> 的形状替身。卖家昵称/ID 用的是假值，且 summarizeOrders 根本不会读它们。",
+  "apiVersion": "0.25.0",
+  "data": [
+    { "id": "aaaaaaaaaaaaaaaaaaaaaaaa", "type": "sell", "platinum": 80, "quantity": 1, "perTrade": 1, "visible": true, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u1", "ingameName": "FakeSellerOne", "platform": "pc", "status": "offline" } },
+    { "id": "bbbbbbbbbbbbbbbbbbbbbbbb", "type": "sell", "platinum": 45, "quantity": 2, "perTrade": 1, "visible": true, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u2", "ingameName": "FakeSellerTwo", "platform": "pc", "status": "ingame" } },
+    { "id": "cccccccccccccccccccccccc", "type": "sell", "platinum": 60, "quantity": 1, "perTrade": 1, "visible": true, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u3", "ingameName": "FakeSellerThree", "platform": "pc", "status": "online" } },
+    { "id": "dddddddddddddddddddddddd", "type": "sell", "platinum": 5, "quantity": 1, "perTrade": 1, "visible": false, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u4", "ingameName": "Hidden", "platform": "pc", "status": "ingame" } },
+    { "id": "eeeeeeeeeeeeeeeeeeeeeeee", "type": "sell", "platinum": 30, "quantity": 1, "perTrade": 1, "visible": true, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u5", "ingameName": "OtherPlatform", "platform": "ps4", "status": "ingame" } },
+    { "id": "ffffffffffffffffffffffff", "type": "buy", "platinum": 25, "quantity": 1, "perTrade": 1, "visible": true, "itemId": "56c3bbfc5d2f0202da32e943", "user": { "id": "u6", "ingameName": "Buyer", "platform": "pc", "status": "ingame" } }
+  ]
+}

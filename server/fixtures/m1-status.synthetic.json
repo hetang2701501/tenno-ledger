@@ -1,0 +1,7 @@
+{
+  "_comment": "合成数据（synthetic）：collector/state/m1-status.json 的形状替身（真实文件是 {updatedAt, ok, code, message}）。仅用于 selftest，不含任何真实采集数据。",
+  "updatedAt": "2026-12-23T08:00:00.000Z",
+  "ok": false,
+  "code": "MEMORY_READER_NO_SIGNATURE",
+  "message": "signatures.json 里没有可用签名（未验证任何游戏内存布局）"
+}

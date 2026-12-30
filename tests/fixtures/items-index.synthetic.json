@@ -1,0 +1,105 @@
+{
+  "_synthetic": true,
+  "_note": "合成物品索引（QA 手工构造，非真实快照）。字段按 docs/ARCHITECTURE.md §3 的 Item 模型；uniqueName 除守护武器路径段 /Lotus/Types/Sentinels/SentinelWeapons/ 外均为示意，未与真实 warframe-public-export 核对。故意覆盖：K=1000 与 K=500、cap 缺省与 cap=40、守护本体与守护武器、Arch-Gun（无主力槽）、非可水装备。",
+  "items": [
+    {
+      "uniqueName": "/Lotus/Types/Suits/SyntheticFrameA",
+      "name": "Synthetic Frame A",
+      "category": "Warframe",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": false
+    },
+    {
+      "uniqueName": "/Lotus/Types/Suits/SyntheticFrameB",
+      "name": "Synthetic Frame B",
+      "category": "Warframe",
+      "masterable": true,
+      "masteryReq": 8,
+      "maxLevelCap": 30,
+      "tradable": false
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryCap40",
+      "name": "Synthetic Kuva-like Primary (cap 40)",
+      "category": "Primary",
+      "masterable": true,
+      "masteryReq": 13,
+      "maxLevelCap": 40,
+      "tradable": false
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticSecondary",
+      "name": "Synthetic Secondary",
+      "category": "Secondary",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": true
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticMelee",
+      "name": "Synthetic Melee",
+      "category": "Melee",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": true
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticMeleeB",
+      "name": "Synthetic Melee B",
+      "category": "Melee",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": true
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryForma",
+      "name": "Synthetic Primary (forma once)",
+      "category": "Primary",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": true
+    },
+    {
+      "uniqueName": "/Lotus/Types/Weapons/SyntheticArchGun",
+      "name": "Synthetic Arch-Gun",
+      "category": "Arch-Gun",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": false
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/SyntheticSentinel",
+      "name": "Synthetic Sentinel",
+      "category": "Sentinel",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": false
+    },
+    {
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/SyntheticSentinelGun",
+      "name": "Synthetic Sentinel Weapon",
+      "category": "Sentinel",
+      "masterable": true,
+      "masteryReq": 0,
+      "maxLevelCap": 30,
+      "tradable": false,
+      "_noteK": "warframestat 可能把守护武器的 category 记为 Sentinel ⇒ kFor 返回 1000；契约 §4 未明确守护武器的 K（见报告）"
+    },
+    {
+      "uniqueName": "/Lotus/Types/Misc/SyntheticNonMasterable",
+      "name": "Synthetic Misc (not masterable)",
+      "category": "Misc",
+      "masterable": false,
+      "masteryReq": 0,
+      "tradable": true
+    }
+  ]
+}

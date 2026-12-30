@@ -1,0 +1,220 @@
+{
+  "_synthetic": true,
+  "_note": "合成数据（由 tests/reference/profile-view.mjs + shared/formulas.mjs 生成，非真实账号、非 server 实际输出）。固定 fetchedAt=1700000000000 / masteryRank=7 / stale=false 以便逐字节比对。",
+  "_diagnostics": {
+    "unknownItems": 1,
+    "nonMasterable": 1,
+    "excludedSentinel": 1,
+    "unknownWeapons": 0,
+    "noSlot": 1
+  },
+  "view": {
+    "displayName": "SyntheticTenno",
+    "masteryRank": 7,
+    "fetchedAt": 1700000000000,
+    "stale": false,
+    "xpInfo": [
+      {
+        "uniqueName": "/Lotus/Types/Suits/SyntheticFrameA",
+        "xp": 900000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Suits/SyntheticFrameB",
+        "xp": 450000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryCap40",
+        "xp": 450000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticSecondary",
+        "xp": 449999
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticMelee",
+        "xp": 900001
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryForma",
+        "xp": 500000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticArchGun",
+        "xp": 225000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticMeleeB",
+        "xp": 1000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Sentinels/SyntheticSentinel",
+        "xp": 900000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/SyntheticSentinelGun",
+        "xp": 450000
+      },
+      {
+        "uniqueName": "/Lotus/Types/Misc/SyntheticNonMasterable",
+        "xp": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticNotInIndex",
+        "xp": 12345
+      }
+    ],
+    "items": [
+      {
+        "uniqueName": "/Lotus/Types/Suits/SyntheticFrameA",
+        "name": "Synthetic Frame A",
+        "category": "Warframe",
+        "xp": 900000,
+        "rank": 30,
+        "cap": 30,
+        "maxed": true,
+        "xpToMax": 0,
+        "xpToNextRank": 0,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Suits/SyntheticFrameB",
+        "name": "Synthetic Frame B",
+        "category": "Warframe",
+        "xp": 450000,
+        "rank": 21,
+        "cap": 30,
+        "maxed": false,
+        "xpToMax": 450000,
+        "xpToNextRank": 34000,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryCap40",
+        "name": "Synthetic Kuva-like Primary (cap 40)",
+        "category": "Primary",
+        "xp": 450000,
+        "rank": 30,
+        "cap": 40,
+        "maxed": false,
+        "xpToMax": 350000,
+        "xpToNextRank": 30500,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticSecondary",
+        "name": "Synthetic Secondary",
+        "category": "Secondary",
+        "xp": 449999,
+        "rank": 29,
+        "cap": 30,
+        "maxed": false,
+        "xpToMax": 1,
+        "xpToNextRank": 1,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticMelee",
+        "name": "Synthetic Melee",
+        "category": "Melee",
+        "xp": 900001,
+        "rank": 30,
+        "cap": 30,
+        "maxed": true,
+        "xpToMax": 0,
+        "xpToNextRank": 0,
+        "formaHint": 2
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryForma",
+        "name": "Synthetic Primary (forma once)",
+        "category": "Primary",
+        "xp": 500000,
+        "rank": 30,
+        "cap": 30,
+        "maxed": true,
+        "xpToMax": 0,
+        "xpToNextRank": 0,
+        "formaHint": 1
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticArchGun",
+        "name": "Synthetic Arch-Gun",
+        "category": "Arch-Gun",
+        "xp": 225000,
+        "rank": 21,
+        "cap": 30,
+        "maxed": false,
+        "xpToMax": 225000,
+        "xpToNextRank": 17000,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticMeleeB",
+        "name": "Synthetic Melee B",
+        "category": "Melee",
+        "xp": 1000,
+        "rank": 1,
+        "cap": 30,
+        "maxed": false,
+        "xpToMax": 449000,
+        "xpToNextRank": 1000,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Sentinels/SyntheticSentinel",
+        "name": "Synthetic Sentinel",
+        "category": "Sentinel",
+        "xp": 900000,
+        "rank": 30,
+        "cap": 30,
+        "maxed": true,
+        "xpToMax": 0,
+        "xpToNextRank": 0,
+        "formaHint": 0
+      },
+      {
+        "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/SyntheticSentinelGun",
+        "name": "Synthetic Sentinel Weapon",
+        "category": "Sentinel",
+        "xp": 450000,
+        "rank": 21,
+        "cap": 30,
+        "maxed": false,
+        "xpToMax": 450000,
+        "xpToNextRank": 34000,
+        "formaHint": 0
+      }
+    ],
+    "mains": {
+      "primary": {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticPrimaryCap40",
+        "equipTime": 500000,
+        "xp": 450000,
+        "kills": 4200
+      },
+      "secondary": {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticSecondary",
+        "equipTime": 400000,
+        "xp": 449999,
+        "kills": 900
+      },
+      "melee": {
+        "uniqueName": "/Lotus/Types/Weapons/SyntheticMelee",
+        "equipTime": 300000,
+        "xp": 900001,
+        "kills": 77
+      },
+      "warframe": {
+        "uniqueName": "/Lotus/Types/Suits/SyntheticFrameA",
+        "equipTime": 200000,
+        "xp": 900000,
+        "kills": 0
+      }
+    },
+    "totals": {
+      "totalXp": 5226000,
+      "maxedCount": 4,
+      "unmasteredOwnedCount": 6
+    }
+  }
+}

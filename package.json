@@ -1,0 +1,19 @@
+{
+  "name": "tenno-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "星际战甲国际服账号助手：只读、零依赖、数据留本地",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test",
+    "data": "node tools/fetch-data.mjs",
+    "validate": "node tools/validate-data.mjs",
+    "audit": "node tools/inventory-audit.mjs",
+    "icons": "node tools/fetch-icons.mjs",
+    "build": "node tools/build-portable.mjs --zip"
+  }
+}

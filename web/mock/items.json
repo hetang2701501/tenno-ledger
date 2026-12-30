@@ -1,0 +1,117 @@
+[
+  { "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur", "name": "Excalibur", "nameZh": "圣剑", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": false },
+  { "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra", "name": "Excalibur Umbra", "nameZh": "暗影圣剑", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": false },
+  { "uniqueName": "/Lotus/Powersuits/Volt/Volt", "name": "Volt", "nameZh": "伏特", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": false },
+  { "uniqueName": "/Lotus/Powersuits/Rhino/Rhino", "name": "Rhino", "nameZh": "犀牛", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 35000 },
+  { "uniqueName": "/Lotus/Powersuits/Ash/AshPrime", "name": "Ash Prime", "nameZh": "灰烬 Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeBlueprint", "name": "Ash Prime Blueprint", "nameZh": "灰烬 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeChassis", "name": "Ash Prime Chassis", "nameZh": "灰烬 Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeNeuroptics", "name": "Ash Prime Neuroptics", "nameZh": "灰烬 Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Ash/AshPrimeSystems", "name": "Ash Prime Systems", "nameZh": "灰烬 Prime 系统", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime", "name": "Saryn Prime", "nameZh": "毒素 Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrimeBlueprint", "name": "Saryn Prime Blueprint", "nameZh": "毒素 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrimeChassis", "name": "Saryn Prime Chassis", "nameZh": "毒素 Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrimeNeuroptics", "name": "Saryn Prime Neuroptics", "nameZh": "毒素 Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrimeSystems", "name": "Saryn Prime Systems", "nameZh": "毒素 Prime 系统", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime", "name": "Wisp Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeBlueprint", "name": "Wisp Prime Blueprint", "nameZh": "Wisp Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeChassis", "name": "Wisp Prime Chassis", "nameZh": "Wisp Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeNeuroptics", "name": "Wisp Prime Neuroptics", "nameZh": "Wisp Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Wisp/WispPrimeSystems", "name": "Wisp Prime Systems", "nameZh": "Wisp Prime 系统", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime", "name": "Frost Prime", "nameZh": "冰霜 Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeBlueprint", "name": "Frost Prime Blueprint", "nameZh": "冰霜 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeChassis", "name": "Frost Prime Chassis", "nameZh": "冰霜 Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeNeuroptics", "name": "Frost Prime Neuroptics", "nameZh": "冰霜 Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Frost/FrostPrimeSystems", "name": "Frost Prime Systems", "nameZh": "冰霜 Prime 系统", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrime", "name": "Nova Prime", "nameZh": "新星 Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeBlueprint", "name": "Nova Prime Blueprint", "nameZh": "新星 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeChassis", "name": "Nova Prime Chassis", "nameZh": "新星 Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeNeuroptics", "name": "Nova Prime Neuroptics", "nameZh": "新星 Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nova/NovaPrimeSystems", "name": "Nova Prime Systems", "nameZh": "新星 Prime 系统", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrime", "name": "Nyx Prime", "nameZh": "诺娃 Prime", "category": "Warframe", "masterable": true, "masteryReq": 0, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeBlueprint", "name": "Nyx Prime Blueprint", "nameZh": "诺娃 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeChassis", "name": "Nyx Prime Chassis", "nameZh": "诺娃 Prime 机体", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeNeuroptics", "name": "Nyx Prime Neuroptics", "nameZh": "诺娃 Prime 头部神经光元", "count": 1 },
+      { "uniqueName": "/Lotus/Powersuits/Nyx/NyxPrimeSystems", "name": "Nyx Prime Systems", "nameZh": "诺娃 Prime 系统", "count": 1 }
+    ] },
+
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Braton", "name": "Braton", "nameZh": "布拉顿", "category": "Primary", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 2500 },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Karak", "name": "Karak", "nameZh": "卡拉克", "category": "Primary", "masterable": true, "masteryReq": 1, "tradable": false, "creditsCost": 3000 },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrime", "name": "Braton Prime", "nameZh": "布拉顿 Prime", "category": "Primary", "masterable": true, "masteryReq": 8, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeBlueprint", "name": "Braton Prime Blueprint", "nameZh": "布拉顿 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeStock", "name": "Braton Prime Stock", "nameZh": "布拉顿 Prime 枪托", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeBarrel", "name": "Braton Prime Barrel", "nameZh": "布拉顿 Prime 枪管", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrimeReceiver", "name": "Braton Prime Receiver", "nameZh": "布拉顿 Prime 机匣", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrime", "name": "Soma Prime", "nameZh": "索玛 Prime", "category": "Primary", "masterable": true, "masteryReq": 10, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeBlueprint", "name": "Soma Prime Blueprint", "nameZh": "索玛 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeStock", "name": "Soma Prime Stock", "nameZh": "索玛 Prime 枪托", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeBarrel", "name": "Soma Prime Barrel", "nameZh": "索玛 Prime 枪管", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SomaPrimeReceiver", "name": "Soma Prime Receiver", "nameZh": "索玛 Prime 机匣", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/IgnisWraith", "name": "Ignis Wraith", "nameZh": "烈焰 Wraith", "category": "Primary", "masterable": true, "masteryReq": 10, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Tigris", "name": "Tigris", "nameZh": "猛虎", "category": "Primary", "masterable": true, "masteryReq": 9, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonVandal", "name": "Braton Vandal", "nameZh": "布拉顿 Vandal", "category": "Primary", "masterable": true, "masteryReq": 10, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/PrismaGrakata", "name": "Prisma Grakata", "nameZh": "棱晶 Grakata", "category": "Primary", "masterable": true, "masteryReq": 9, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VaykorHek", "name": "Vaykor Hek", "category": "Primary", "masterable": true, "masteryReq": 8, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/KuvaBramma", "name": "Kuva Bramma", "nameZh": "赤毒布拉玛", "category": "Primary", "masterable": true, "masteryReq": 15, "maxLevelCap": 40, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Rifle/KarakWraith", "name": "Karak Wraith", "nameZh": "卡拉克 Wraith", "category": "Primary", "masterable": true, "masteryReq": 10, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrime", "name": "Sicarus Prime", "nameZh": "西卡鲁斯 Prime", "category": "Secondary", "masterable": true, "masteryReq": 8, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeBlueprint", "name": "Sicarus Prime Blueprint", "nameZh": "西卡鲁斯 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeBarrel", "name": "Sicarus Prime Barrel", "nameZh": "西卡鲁斯 Prime 枪管", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SicarusPrimeReceiver", "name": "Sicarus Prime Receiver", "nameZh": "西卡鲁斯 Prime 机匣", "count": 1 }
+    ] },
+
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/Lato", "name": "Lato", "nameZh": "拉托", "category": "Secondary", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 2500 },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/Lex", "name": "Lex", "nameZh": "莱克斯", "category": "Secondary", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 3000 },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal", "name": "Lato Vandal", "nameZh": "拉托 Vandal", "category": "Secondary", "masterable": true, "masteryReq": 8, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/MaraDetron", "name": "Mara Detron", "nameZh": "玛拉 Detron", "category": "Secondary", "masterable": true, "masteryReq": 9, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/SynoidGammacor", "name": "Synoid Gammacor", "nameZh": "集团 Gammacor", "category": "Secondary", "masterable": true, "masteryReq": 10, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/KuvaSeer", "name": "Kuva Seer", "nameZh": "赤毒 Seer", "category": "Secondary", "masterable": true, "masteryReq": 13, "maxLevelCap": 40, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/TenetCycron", "name": "Tenet Cycron", "nameZh": "信条 Cycron", "category": "Secondary", "masterable": true, "masteryReq": 14, "maxLevelCap": 40, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Pistol/CodaPyrana", "name": "Coda Pyrana", "category": "Secondary", "masterable": true, "masteryReq": 12, "maxLevelCap": 40, "tradable": true },
+
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Skana", "name": "Skana", "nameZh": "斯卡纳", "category": "Melee", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 2500 },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Amphis", "name": "Amphis", "nameZh": "安菲斯", "category": "Melee", "masterable": true, "masteryReq": 8, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Ninkondi", "name": "Ninkondi", "nameZh": "尼康迪", "category": "Melee", "masterable": true, "masteryReq": 8, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrime", "name": "Venka Prime", "nameZh": "毒牙 Prime", "category": "Melee", "masterable": true, "masteryReq": 8, "tradable": true,
+    "components": [
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeBlueprint", "name": "Venka Prime Blueprint", "nameZh": "毒牙 Prime 蓝图", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeBlade", "name": "Venka Prime Blade", "nameZh": "毒牙 Prime 刃", "count": 1 },
+      { "uniqueName": "/Lotus/Weapons/Tenno/Melee/VenkaPrimeGauntlet", "name": "Venka Prime Gauntlet", "nameZh": "毒牙 Prime 臂甲", "count": 1 }
+    ] },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Paracesis", "name": "Paracesis", "nameZh": "帕拉塞西斯", "category": "Melee", "masterable": true, "masteryReq": 8, "maxLevelCap": 40, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Skiajiati", "name": "Skiajiati", "nameZh": "斯基亚加蒂", "category": "Melee", "masterable": true, "masteryReq": 9, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tatsu", "name": "Tatsu", "category": "Melee", "masterable": true, "masteryReq": 9, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Vitrica", "name": "Vitrica", "category": "Melee", "masterable": true, "masteryReq": 12, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/TenetExec", "name": "Tenet Exec", "nameZh": "信条 Exec", "category": "Melee", "masterable": true, "masteryReq": 14, "maxLevelCap": 40, "tradable": true },
+  { "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrismaSkana", "name": "Prisma Skana", "nameZh": "棱晶 Skana", "category": "Melee", "masterable": true, "masteryReq": 9, "tradable": true },
+
+  { "uniqueName": "/Lotus/Types/Sentinels/Sentinel/Carrier", "name": "Carrier", "nameZh": "搬运者", "category": "Sentinel", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 50000 },
+  { "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/Sweeper", "name": "Sweeper", "nameZh": "清扫者", "category": "Sentinel Weapon", "masterable": true, "masteryReq": 1, "tradable": false, "creditsCost": 15000 },
+  { "uniqueName": "/Lotus/Types/Pets/Kubrow/Kubrow", "name": "Kubrow", "nameZh": "库狛", "category": "Pets", "masterable": true, "masteryReq": 1, "tradable": false },
+  { "uniqueName": "/Lotus/Types/Pets/Kavat/SmeetaKavat", "name": "Smeeta Kavat", "nameZh": "斯米塔猫", "category": "Pets", "masterable": true, "masteryReq": 6, "tradable": false },
+
+  { "uniqueName": "/Lotus/Powersuits/Archwing/Itzal", "name": "Itzal", "nameZh": "伊扎尔", "category": "Archwing", "masterable": true, "masteryReq": 0, "tradable": false },
+  { "uniqueName": "/Lotus/Weapons/Archwing/ArchGun/Imperator", "name": "Imperator", "nameZh": "统帅", "category": "Arch-Gun", "masterable": true, "masteryReq": 6, "tradable": false, "creditsCost": 30000 },
+  { "uniqueName": "/Lotus/Weapons/Archwing/ArchMelee/Veritux", "name": "Veritux", "nameZh": "维里图斯", "category": "Arch-Melee", "masterable": true, "masteryReq": 0, "tradable": false, "creditsCost": 30000 },
+
+  { "uniqueName": "/Lotus/Types/Items/MiscItems/Forma", "name": "Forma", "nameZh": "Forma", "category": "Misc", "masterable": false, "tradable": true },
+  { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemSatal", "name": "Requiem Satal", "nameZh": "安魂 Satal", "category": "Mod", "masterable": false, "tradable": true },
+  { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemLohk", "name": "Requiem Lohk", "nameZh": "安魂 Lohk", "category": "Mod", "masterable": false, "tradable": true },
+  { "uniqueName": "/Lotus/Types/Mods/Requiem/RequiemXata", "name": "Requiem Xata", "nameZh": "安魂 Xata", "category": "Mod", "masterable": false, "tradable": true }
+]

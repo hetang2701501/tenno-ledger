@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Tenno Ledger 星际战甲国际服收藏手账">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111d"/>
+      <stop offset="0.55" stop-color="#102539"/>
+      <stop offset="1" stop-color="#173550"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe6a6"/>
+      <stop offset="0.45" stop-color="#e9b64f"/>
+      <stop offset="1" stop-color="#b97a1f"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3a55"/>
+      <stop offset="1" stop-color="#0a1522"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#efba4e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#efba4e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9dc4e6" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="26.5" fill="none" stroke="#e3ac43" stroke-opacity=".55" stroke-width="3"/>
+
+  <circle cx="1020" cy="180" r="230" fill="url(#glow)"/>
+  <circle cx="1010" cy="170" r="150" fill="none" stroke="#e9b64f" stroke-opacity=".16" stroke-width="2"/>
+  <circle cx="1010" cy="170" r="110" fill="none" stroke="#e9b64f" stroke-opacity=".22" stroke-width="2" stroke-dasharray="4 10"/>
+
+  <!-- 战利品卡片：灰卡、蓝图标记、彩图 -->
+  <g transform="translate(870 42) rotate(-10 85 118)">
+    <rect x="0" y="0" width="150" height="204" rx="16" fill="url(#card)" stroke="#8fa6bd" stroke-width="3"/>
+    <rect x="16" y="16" width="118" height="122" rx="9" fill="#0a1523" stroke="#2e4963" stroke-width="2"/>
+    <path d="M49 75h29l13 13v34H49V75zm28 0v14h14" fill="none" stroke="#93a9c0" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="18" y="156" width="76" height="10" rx="5" fill="#94a9bf" opacity=".6"/>
+    <rect x="18" y="176" width="48" height="8" rx="4" fill="#5e7894" opacity=".6"/>
+  </g>
+  <g transform="translate(928 58) rotate(8 85 118)">
+    <rect x="0" y="0" width="150" height="204" rx="16" fill="url(#card)" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="16" y="16" width="118" height="122" rx="9" fill="#12283d" stroke="#3c5f82" stroke-width="2"/>
+    <circle cx="75" cy="72" r="34" fill="none" stroke="#f0c25e" stroke-width="5" opacity=".85"/>
+    <path d="M75 42v60M45 72h60" stroke="#f0c25e" stroke-width="3" opacity=".4"/>
+    <rect x="18" y="156" width="84" height="10" rx="5" fill="#f3d89a" opacity=".75"/>
+    <rect x="18" y="176" width="52" height="8" rx="4" fill="#afc4d8" opacity=".45"/>
+  </g>
+  <g transform="translate(986 78) rotate(-3 75 110)">
+    <rect x="0" y="0" width="150" height="204" rx="16" fill="url(#card)" stroke="url(#gold)" stroke-width="4"/>
+    <rect x="16" y="16" width="118" height="122" rx="9" fill="#102337" stroke="#365777" stroke-width="2"/>
+    <path d="M47 83l18-22 18 16 12-10 14 16v17H47V83z" fill="none" stroke="#e8bd63" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="18" y="156" width="70" height="10" rx="5" fill="#f3d89a" opacity=".75"/>
+    <rect x="18" y="176" width="42" height="8" rx="4" fill="#afc4d8" opacity=".45"/>
+    <rect x="9" y="202" width="132" height="8" rx="4" fill="#45d69a"/>
+  </g>
+  <g transform="translate(884 72)">
+    <rect x="-20" y="-18" width="78" height="30" rx="15" fill="#1e6fd9" stroke="#07111c" stroke-width="3"/>
+    <path d="M-6 -11h18l7 7v15H-6v-22zm15 0v8h8" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <text x="36" y="4" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">×10</text>
+  </g>
+
+  <!-- 左侧标题 -->
+  <g>
+    <rect x="72" y="54" width="224" height="38" rx="19" fill="#e9b64f" fill-opacity=".12" stroke="#e9b64f" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="96" cy="73" r="5" fill="#45d69a"/>
+    <text x="112" y="80" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#f3d89a">WARFRAME · 国际服</text>
+
+    <text x="70" y="163" font-family="'Arial Black','Impact','Microsoft YaHei',sans-serif" font-size="72" font-weight="900" letter-spacing="3" fill="#ffffff">TENNO LEDGER</text>
+    <text x="74" y="219" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="33" font-weight="700" letter-spacing="3" fill="#f0c25e">星际战甲国际服 · 收藏手账</text>
+    <text x="75" y="266" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="20" letter-spacing="2" fill="#b7c8da">只读获取 · 零依赖 · 数据留在本机</text>
+  </g>
+
+  <!-- 底部彩条 -->
+  <rect x="72" y="296" width="60" height="5" rx="2.5" fill="#45d69a"/>
+  <rect x="140" y="296" width="32" height="5" rx="2.5" fill="#efba4e"/>
+  <rect x="180" y="296" width="18" height="5" rx="2.5" fill="#8b6cf6"/>
+</svg>

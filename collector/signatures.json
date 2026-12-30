@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "note": "M1 只读内存采集的签名/布局表。**默认为空**：本项目没有逆向过游戏内存，任何偏移都未经验证。",
+  "schema": {
+    "id": "签名标识（写进 m1-status.json）",
+    "enabled": "false 表示跳过",
+    "processName": "目标进程名（不含扩展名），如 Warframe.x64",
+    "patternHex": "在主模块里查找的字节模式（十六进制，偶数位）",
+    "patternOffset": "命中地址到结构基址的偏移（可缺省 0）",
+    "pointerChain": "从结构基址出发的指针链偏移数组（可缺省 []）",
+    "structSize": "最终结构体一次读取的字节数",
+    "items": {
+      "countOffset": "物品数量字段在结构体里的偏移",
+      "headerSize": "第一条记录相对结构体起点的偏移",
+      "stride": "每条记录的长度",
+      "maxCount": "数量超过它就判定不可信（防脏数据）",
+      "fields": {
+        "uniqueName": { "offset": 0, "type": "utf16", "max": 96 },
+        "count": { "offset": 96, "type": "int32" },
+        "xp": { "offset": 100, "type": "int32" }
+      }
+    },
+    "foundry": {
+      "countOffset": "铸造队列数量字段偏移",
+      "headerSize": "第一条记录偏移",
+      "stride": "每条记录长度",
+      "fields": {
+        "uniqueName": { "offset": 0, "type": "utf16", "max": 48 },
+        "remainingSec": { "offset": 48, "type": "int32" }
+      }
+    }
+  },
+  "signatures": []
+}

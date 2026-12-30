@@ -1,0 +1,21 @@
+{
+  "_comment": "合成数据（synthetic）：data/nodes.json 的迷你替身，演示 server 能接受的两种形状（对象键 = 节点 ID；name 若是 /Lotus/Language/... 本地化键会先用 data/loc.json 翻译，翻译不到退化为末段）。",
+  "SolNode45": {
+    "name": "/Lotus/Language/Locations/Apollodorus",
+    "systemName": "/Lotus/Language/Locations/Mercury",
+    "missionType": "MT_CAPTURE",
+    "faction": "FC_GRINEER"
+  },
+  "SolNode59": {
+    "name": "Terminus",
+    "systemName": "Mercury",
+    "missionType": "MT_MOBILE_DEFENSE",
+    "faction": "FC_INFESTATION"
+  },
+  "CrewBattleNode530": {
+    "name": "/Lotus/Language/Locations/RuseWarField",
+    "systemName": "/Lotus/Language/Locations/DeepSpace",
+    "missionType": "MT_RAILJACK",
+    "faction": "FC_GRINEER"
+  }
+}

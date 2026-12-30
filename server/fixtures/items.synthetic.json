@@ -1,0 +1,14 @@
+{
+  "_comment": "合成数据（synthetic）：data/items.json 的迷你替身，字段按 docs/ARCHITECTURE.md §3 的 Item 构造。仅用于解析器自测；真实数据由 data-eng 产出到 data/items.json。",
+  "items": [
+    { "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur", "name": "Excalibur", "category": "Warframe", "masterable": true, "masteryReq": 0, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Powersuits/Volt/Volt", "name": "Volt", "category": "Warframe", "masterable": true, "masteryReq": 0, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Weapons/Tenno/Primary/Rifle/PrimeSoma/PrimeSoma", "name": "Soma Prime", "category": "Primary", "masterable": true, "masteryReq": 7, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Weapons/Tenno/Secondary/Pistol/PrimeLex/PrimeLex", "name": "Lex Prime", "category": "Secondary", "masterable": true, "masteryReq": 8, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana", "name": "Nikana Prime", "category": "Melee", "masterable": true, "masteryReq": 12, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Weapons/Tenno/Primary/Shotgun/KuvaBrakk/KuvaBrakk", "name": "Kuva Brakk", "category": "Primary", "masterable": true, "masteryReq": 15, "maxLevelCap": 40, "tradable": true },
+    { "uniqueName": "/Lotus/Weapons/Tenno/Melee/HeavyBlade/Paracesis/Paracesis", "name": "Paracesis", "category": "Melee", "masterable": true, "masteryReq": 14, "maxLevelCap": 40, "tradable": true },
+    { "uniqueName": "/Lotus/Types/Sentinels/SentinelWeapons/SentinelWeaponPrime/PrimeVigil", "name": "Vigil Prime", "category": "Sentinel", "masterable": true, "masteryReq": 8, "maxLevelCap": 30, "tradable": true },
+    { "uniqueName": "/Lotus/Types/Sentinels/PrimeWyrm/PrimeWyrm", "name": "Wyrm Prime", "category": "Sentinel", "masterable": true, "masteryReq": 8, "maxLevelCap": 30, "tradable": true }
+  ]
+}

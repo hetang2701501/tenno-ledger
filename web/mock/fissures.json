@@ -1,0 +1,11 @@
+[
+  { "era": "Lith", "node": "Everest (Earth)", "missionType": "Excavation", "enemy": "Grineer", "activation": "2026-12-23T06:00:00.000Z", "expiry": "2026-12-23T06:52:00.000Z", "expired": false },
+  { "era": "Lith", "node": "Tethys (Saturn)", "missionType": "Sabotage", "enemy": "Grineer", "activation": "2026-12-23T06:10:00.000Z", "expiry": "2026-12-23T06:35:00.000Z", "expired": false },
+  { "era": "Meso", "node": "Io (Jupiter)", "missionType": "Defense", "enemy": "Corpus", "activation": "2026-12-23T06:05:00.000Z", "expiry": "2026-12-23T07:20:00.000Z", "expired": false },
+  { "era": "Neo", "node": "Ceres (Ceres)", "missionType": "Sabotage", "enemy": "Grineer", "activation": "2026-12-23T06:20:00.000Z", "expiry": "2026-12-23T07:05:00.000Z", "expired": false },
+  { "era": "Neo", "node": "Kappa (Sedna)", "missionType": "Spy", "enemy": "Grineer", "activation": "2026-12-23T06:30:00.000Z", "expiry": "2026-12-23T06:58:00.000Z", "expired": false },
+  { "era": "Axi", "node": "Xini (Eris)", "missionType": "Interception", "enemy": "Infested", "activation": "2026-12-23T06:15:00.000Z", "expiry": "2026-12-23T07:40:00.000Z", "expired": false },
+  { "era": "Axi", "node": "Hieracon (Pluto)", "missionType": "Excavation", "enemy": "Corpus", "activation": "2026-12-23T06:25:00.000Z", "expiry": "2026-12-23T06:45:00.000Z", "expired": false },
+  { "era": "Requiem", "node": "Kuva Fortress (Kuva Fortress)", "missionType": "Survival", "enemy": "Grineer", "activation": "2026-12-23T06:40:00.000Z", "expiry": "2026-12-23T07:30:00.000Z", "expired": false },
+  { "era": "Meso", "node": "Mercury (Mercury)", "missionType": "Interception", "enemy": "Grineer", "activation": "2026-12-23T04:00:00.000Z", "expiry": "2026-12-23T04:40:00.000Z", "expired": true }
+]

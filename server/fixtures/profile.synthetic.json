@@ -1,0 +1,38 @@
+{
+  "_comment": "合成数据（synthetic）：形状按 DE getProfileViewingData.php 的公开结构手工构造，账号/昵称/数值全部虚构，仅用于解析器开发与自测。绝不包含真实玩家数据。",
+  "Results": [
+    {
+      "AccountId": { "$oid": "000000000000000000000000" },
+      "DisplayName": "SyntheticTenno",
+      "PlayerLevel": 27,
+      "LoadOutInventory": {
+        "Powersuit": "/Lotus/Powersuits/Excalibur/Excalibur",
+        "Weapon": "/Lotus/Weapons/Tenno/Primary/Rifle/PrimeSoma/PrimeSoma",
+        "HeavyWeapon": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana",
+        "XPInfo": [
+          { "ItemType": "/Lotus/Powersuits/Excalibur/Excalibur", "XP": 900000 },
+          { "ItemType": "/Lotus/Powersuits/Volt/Volt", "XP": 450000 },
+          { "ItemType": "/Lotus/Powersuits/Frost/Frost", "XP": 120000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Primary/Rifle/PrimeSoma/PrimeSoma", "XP": 450000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Secondary/Pistol/PrimeLex/PrimeLex", "XP": 225000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana", "XP": 450000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana", "XP": 450000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Primary/Shotgun/KuvaBrakk/KuvaBrakk", "XP": 450000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Melee/HeavyBlade/Paracesis/Paracesis", "XP": 800000 },
+          { "ItemType": "/Lotus/Types/Sentinels/SentinelWeapons/SentinelWeaponPrime/PrimeVigil", "XP": 900000 },
+          { "ItemType": "/Lotus/Types/Sentinels/PrimeWyrm/PrimeWyrm", "XP": 900000 },
+          { "ItemType": "/Lotus/Weapons/Tenno/Primary/Bow/Paris/Paris", "XP": 0 }
+        ]
+      },
+      "Stats": {
+        "Weapons": [
+          { "type": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana", "equipTime": 98765.4, "kills": 4321, "deaths": 12 },
+          { "type": "/Lotus/Weapons/Tenno/Primary/Rifle/PrimeSoma/PrimeSoma", "equipTime": 54321.0, "kills": 2100, "deaths": 4 },
+          { "type": "/Lotus/Types/Sentinels/SentinelWeapons/SentinelWeaponPrime/PrimeVigil", "equipTime": 99999.9, "kills": 8888, "deaths": 0 },
+          { "type": "/Lotus/Weapons/Tenno/Secondary/Pistol/PrimeLex/PrimeLex", "equipTime": 1234.5, "kills": 100, "deaths": 1 },
+          { "type": "/Lotus/Powersuits/Excalibur/Excalibur", "equipTime": 30000.0, "kills": 0, "deaths": 3 }
+        ]
+      }
+    }
+  ]
+}

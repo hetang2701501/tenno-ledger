@@ -1,0 +1,44 @@
+{
+  "_synthetic": true,
+  "_note": "合成数据：视图渲染 HTML 的 sha256 前缀 + 长度，非真实账号快照，不含任何物品数据；node --update-snapshot 更新",
+  "collection": {
+    "hash": "5bedbacbcad52b69",
+    "len": 425686
+  },
+  "inventory": {
+    "hash": "cb5765f7e234faf4",
+    "len": 45749
+  },
+  "relics": {
+    "hash": "5ce1abe716532d86",
+    "len": 116260
+  },
+  "xp": {
+    "hash": "8a572ac8c799093b",
+    "len": 92282
+  },
+  "overview": {
+    "hash": "847004e190ad965c",
+    "len": 3041
+  },
+  "baro": {
+    "hash": "e7d8aef96f9091e7",
+    "len": 3570
+  },
+  "settings": {
+    "hash": "8d00939d9f88159c",
+    "len": 1363
+  },
+  "collection:action": {
+    "hash": "f9921d349b371097"
+  },
+  "collection:partial": {
+    "hash": "f9921d349b371097"
+  },
+  "collection:devoured": {
+    "hash": "f9921d349b371097"
+  },
+  "collection:mastered": {
+    "hash": "f9921d349b371097"
+  }
+}
